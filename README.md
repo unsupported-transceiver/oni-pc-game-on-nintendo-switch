@@ -1,5 +1,7 @@
 # Oni (2001) PC Game Nintendo Swtich port
 
+About the game https://en.wikipedia.org/wiki/Oni_(video_game)
+
 # Disclaimer & License
 
 **I OWN NOTHING**
