@@ -1,8 +1,18 @@
 # Oni (2001) PC Game Nintendo Swtich port
 
-# I OWN NOTHING
+# Disclaimer & License
+
+**I OWN NOTHING**
 
 I used an AI agent to make it runing
+
+**My Contributions:**
+All my original code, modifications, and additions in this repository are released into the public domain under **The Unlicense**. I waive all copyright and related rights to my work — feel free to copy, modify, distribute, or use it for any purpose without restriction.
+
+**Third-Party Code:**
+This project includes code and components from third-party authors. All third-party parts remain the property of their respective copyright holders and are governed by their original licenses.
+
+**USE AT YOUR OWN RISK.** Everything in this repository is provided "as is"
 
 ## upstream-sources
 
