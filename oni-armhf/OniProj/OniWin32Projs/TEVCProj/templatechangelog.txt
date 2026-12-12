@@ -1,0 +1,121 @@
+********************************************
+* Wed May 25 09:44:27 1960
+ *
+********************************************
+* Templates added
+	AISA: AI Character Setup Array
+	AITR: AI script trigger array
+	AIWA: AI Imported Waypoint Array
+	AKAA: Adjacency Array
+	ABNA: bsp tree node Array
+	AKVA: BNV Node Array
+	AKBA: Side Array
+	AKBP: BSP node Array
+	AKDA: Door Frame Array
+	AKEV: Akira Environment
+	AGQC: Gunk Quad Collision Array
+	AGDB: Gunk Quad Debug Array
+	AGQG: Gunk Quad General Array
+	AGQM: Gunk Quad Material
+	AGQR: Gunk Quad Render Array
+	AKOT: Oct tree
+	OTIT: Oct tree interior node Array
+	OTLF: Oct tree leaf node Array
+	QTNA: Quad tree node Array
+	BINA: Binary Data
+	ENVP: Env Particle Array
+	FXLR: FX Laser effect
+	3CLA: RGB Color Array
+	EDIA: Edge Index Array
+	M3GM: Geometry
+	GMAN: Geometry Animation
+	M3GA: GeometryArray
+	PLEA: Plane Equation Array
+	PNTA: 3D Point Array
+	QUDA: Quad array
+	TXCA: Texture Coordinate Array
+	TXMP: Texture Map
+	TXAN: Texture Map Animation
+	TXMA: Texture map array
+	TXMB: Texture Map Big
+	TXPC: Texture Procedure Data
+	M3TA: Triangle array
+	VCRA: 3D Vector Array
+	Impt: Impact
+	Mtrl: Material
+	NMSA: Network Spawn Point Array
+	CONS: Console
+	DOOR: Door
+	OFGA: Object Furn Geom Array
+	OBLS: Object LS Data
+	TRIG: Trigger
+	TRGE: Trigger Emitter
+	TURR: Turret
+	OBAN: Object animation
+	OBDC: Door class array
+	OBOA: Starting Object Array
+	CBPI: Character Body Part Impacts
+	CBPM: Character Body Part Material
+	ONCC: Oni Character Class
+	ONIA: Oni Character Impact Array
+	ONCP: Oni Character Particle Array
+	ONCV: Oni Character Variant
+	CRSA: Corpse Array
+	DPge: Diary Page
+	FILM: Film
+	ONFA: Imported Flag Node Array
+	ONGS: Oni Game Settings
+	HPge: Help Page
+	IGHH: IGUI HUD Help
+	IGPG: IGUI Page
+	IGPA: IGUI Page Array
+	IGSt: IGUI String
+	IGSA: IGUI String Array
+	IPge: Item Page
+	KeyI: Key Icons
+	ONLV: Oni Game Level
+	ONLD: Oni Game Level Descriptor
+	ONMA: Imported Marker Node Array
+	ONOA: Object Gunk Array
+	OPge: Objective Page
+	ONSK: Oni Sky class
+	ONSA: Imported Spawn Array
+	TxtC: Text Console
+	ONTA: Trigger Array
+	ONVL: Oni Variant List
+	WPge: Weapon Page
+	OSBD: Oni Sound Binary Data
+	PSpc: Part Specification
+	PSpL: Part Specification List
+	PSUI: Part Specifications UI
+	SNDD: Sound Data
+	SUBT: Subtitle Array
+	UUEA: Error Binding Array
+	TMFA: Float Array
+	IDXA: Index Array
+	TStr: String
+	StNA: String Array
+	TMRA: Template Reference Array
+	TRAS: Totoro Aiming Screen
+	TRAM: Totoro Animation Sequence
+	TRAC: Animation Collection
+	TRCM: Totoro Quaternion Body
+	TRBS: Totoro Body Set
+	TRMA: Texture Map Array
+	TRFT: Totoro Facing Table
+	TRGA: Totoro Quaternion Body Geometry Array
+	TRIA: Totoro Quaternion Body Index Array
+	TRSC: Screen (aiming) Collection
+	TRTA: Totoro Quaternion Body Translation Array
+	TSFT: Font
+	TSFF: Font Family
+	TSFL: Font Language
+	TSGA: Glyph Array
+	UVDL: UV Data List
+	WMCL: WM Cursor List
+	WMDD: WM Dialog Data
+	WMMB: WM Menu Bar
+	WMM_: WM Menu
+	ONWC: Oni Weapon Class
+* Templates changed
+* Templates removed

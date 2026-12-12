@@ -1,0 +1,22 @@
+# Retail game install + AE game data (copyrighted; not part of the source build)
+/Oni/
+
+# Stray debugging artifact
+/libc.so.6
+
+# Claude artifacts
+.claude/
+
+# Build outputs. build/ itself is tracked: it holds Dockerfile.armhf,
+# Dockerfile.debug, and docker-build.sh, which the CI build needs.
+/build/obj/
+/build/te_obj/
+/build/oni
+/build/*.log
+/build/devroot/
+/build/gl4es-src/
+/build/gl4es.armhf
+/build/gl4es.armhf-dbg
+/build/sdltest*
+# Template extractor binary (its generated templatechecksum.c IS committed)
+/OniProj/OniWin32Projs/TEVCProj/te_extract

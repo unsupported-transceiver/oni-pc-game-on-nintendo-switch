@@ -1,0 +1,1152 @@
+struct: AI2tBehavior
+	sizeof: 724
+*******************************************
+struct: AI2tCombatParameters
+	sizeof: 364
+*******************************************
+struct: AI2tShootingSkill
+	sizeof: 24
+*******************************************
+struct: AI2tTargetingParameters
+	sizeof: 28
+*******************************************
+struct: AI2tVocalizationTable
+	sizeof: 332
+*******************************************
+struct: AI2tWeaponParameters
+	sizeof: 128
+*******************************************
+struct: AItCharacterSetup
+	sizeof: 352
+*******************************************
+template: AItCharacterSetupArray
+	Tag: AISA
+	name: AI Character Setup Array
+	sizeof: 32
+	varElemSize: 352
+	Checksum: 180964060137
+*******************************************
+struct: AItScriptTable
+	sizeof: 260
+*******************************************
+struct: AItScriptTriggerClass
+	sizeof: 84
+*******************************************
+template: AItScriptTriggerClassArray
+	Tag: AITR
+	name: AI script trigger array
+	sizeof: 32
+	varElemSize: 84
+	Checksum: 1763925
+*******************************************
+struct: AItWaypoint
+	sizeof: 28
+*******************************************
+template: AItWaypointArray
+	Tag: AIWA
+	name: AI Imported Waypoint Array
+	sizeof: 32
+	varElemSize: 28
+	Checksum: 1081091
+*******************************************
+struct: AKtAdjacency
+	sizeof: 12
+*******************************************
+template: AKtAdjacencyArray
+	Tag: AKAA
+	name: Adjacency Array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 1171063
+*******************************************
+struct: AKtAlphaBSPTree_Node
+	sizeof: 16
+*******************************************
+template: AKtAlphaBSPTree_NodeArray
+	Tag: ABNA
+	name: bsp tree node Array
+	sizeof: 32
+	varElemSize: 16
+	Checksum: 1207712
+*******************************************
+struct: AKtBNVNode
+	sizeof: 116
+*******************************************
+template: AKtBNVNodeArray
+	Tag: AKVA
+	name: BNV Node Array
+	sizeof: 32
+	varElemSize: 116
+	Checksum: 14616032
+*******************************************
+template: AKtBNVNodeSideArray
+	Tag: AKBA
+	name: Side Array
+	sizeof: 32
+	varElemSize: 28
+	Checksum: 3811460
+*******************************************
+struct: AKtBNVNode_Side
+	sizeof: 28
+*******************************************
+struct: AKtBNV_BSPNode
+	sizeof: 12
+*******************************************
+template: AKtBSPNodeArray
+	Tag: AKBP
+	name: BSP node Array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 848969
+*******************************************
+struct: AKtDoorFrame
+	sizeof: 52
+*******************************************
+template: AKtDoorFrameArray
+	Tag: AKDA
+	name: Door Frame Array
+	sizeof: 32
+	varElemSize: 52
+	Checksum: 3036260
+*******************************************
+template: AKtEnvironment
+	Tag: AKEV
+	name: Akira Environment
+	sizeof: 128
+	varElemSize: 0
+	Checksum: 584922226293
+*******************************************
+template: AKtGQCollisionArray
+	Tag: AGQC
+	name: Gunk Quad Collision Array
+	sizeof: 32
+	varElemSize: 28
+	Checksum: 1887121
+*******************************************
+template: AKtGQDebugArray
+	Tag: AGDB
+	name: Gunk Quad Debug Array
+	sizeof: 32
+	varElemSize: 8
+	Checksum: 470551
+*******************************************
+template: AKtGQGeneralArray
+	Tag: AGQG
+	name: Gunk Quad General Array
+	sizeof: 32
+	varElemSize: 56
+	Checksum: 1835986
+*******************************************
+template: AKtGQMaterial
+	Tag: AGQM
+	name: Gunk Quad Material
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 281254
+*******************************************
+template: AKtGQRenderArray
+	Tag: AGQR
+	name: Gunk Quad Render Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 539195
+*******************************************
+struct: AKtGQ_Collision
+	sizeof: 28
+*******************************************
+struct: AKtGQ_Debug
+	sizeof: 8
+*******************************************
+struct: AKtGQ_General
+	sizeof: 56
+*******************************************
+struct: AKtGQ_Render
+	sizeof: 4
+*******************************************
+template: AKtOctTree
+	Tag: AKOT
+	name: Oct tree
+	sizeof: 28
+	varElemSize: 0
+	Checksum: 76902095368
+*******************************************
+struct: AKtOctTree_InteriorNode
+	sizeof: 32
+*******************************************
+template: AKtOctTree_InteriorNodeArray
+	Tag: OTIT
+	name: Oct tree interior node Array
+	sizeof: 32
+	varElemSize: 32
+	Checksum: 676306
+*******************************************
+struct: AKtOctTree_LeafNode
+	sizeof: 36
+*******************************************
+template: AKtOctTree_LeafNodeArray
+	Tag: OTLF
+	name: Oct tree leaf node Array
+	sizeof: 32
+	varElemSize: 36
+	Checksum: 2010123
+*******************************************
+struct: AKtQuadTree_Node
+	sizeof: 16
+*******************************************
+template: AKtQuadTree_NodeArray
+	Tag: QTNA
+	name: Quad tree node Array
+	sizeof: 32
+	varElemSize: 16
+	Checksum: 421580
+*******************************************
+template: BDtBinaryData
+	Tag: BINA
+	name: Binary Data
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 89617
+*******************************************
+struct: EPtEnvParticle
+	sizeof: 208
+*******************************************
+template: EPtEnvParticleArray
+	Tag: ENVP
+	name: Env Particle Array
+	sizeof: 32
+	varElemSize: 208
+	Checksum: 6799811
+*******************************************
+template: FXtLaser
+	Tag: FXLR
+	name: FX Laser effect
+	sizeof: 20
+	varElemSize: 0
+	Checksum: 28278257833
+*******************************************
+struct: IMtPoint2D
+	sizeof: 4
+*******************************************
+struct: M3tBoundingBox
+	sizeof: 96
+*******************************************
+struct: M3tBoundingBox_Edge
+	sizeof: 288
+*******************************************
+struct: M3tBoundingBox_MinMax
+	sizeof: 24
+*******************************************
+struct: M3tBoundingCircle
+	sizeof: 12
+*******************************************
+struct: M3tBoundingCylinder
+	sizeof: 20
+*******************************************
+struct: M3tBoundingHotdog
+	sizeof: 28
+*******************************************
+struct: M3tBoundingSphere
+	sizeof: 16
+*******************************************
+struct: M3tBoundingVolume
+	sizeof: 372
+*******************************************
+struct: M3tColorRGB
+	sizeof: 12
+*******************************************
+template: M3tColorRGBArray
+	Tag: 3CLA
+	name: RGB Color Array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 321214
+*******************************************
+struct: M3tEdge
+	sizeof: 24
+*******************************************
+struct: M3tEdgeIndex
+	sizeof: 8
+*******************************************
+template: M3tEdgeIndexArray
+	Tag: EDIA
+	name: Edge Index Array
+	sizeof: 32
+	varElemSize: 8
+	Checksum: 505591
+*******************************************
+template: M3tGeometry
+	Tag: M3GM
+	name: Geometry
+	sizeof: 44
+	varElemSize: 0
+	Checksum: 170196001846
+*******************************************
+template: M3tGeometryAnimation
+	Tag: GMAN
+	name: Geometry Animation
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 41447257509
+*******************************************
+template: M3tGeometryArray
+	Tag: M3GA
+	name: GeometryArray
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 22018728114
+*******************************************
+struct: M3tMatrix3x3
+	sizeof: 36
+*******************************************
+struct: M3tMatrix4x3
+	sizeof: 48
+*******************************************
+struct: M3tMatrix4x4
+	sizeof: 64
+*******************************************
+struct: M3tPent
+	sizeof: 20
+*******************************************
+struct: M3tPlaneEquation
+	sizeof: 16
+*******************************************
+template: M3tPlaneEquationArray
+	Tag: PLEA
+	name: Plane Equation Array
+	sizeof: 32
+	varElemSize: 16
+	Checksum: 506936
+*******************************************
+struct: M3tPoint2D
+	sizeof: 8
+*******************************************
+struct: M3tPoint3D
+	sizeof: 12
+*******************************************
+template: M3tPoint3DArray
+	Tag: PNTA
+	name: 3D Point Array
+	sizeof: 64
+	varElemSize: 12
+	Checksum: 3630956
+*******************************************
+struct: M3tPoint4D
+	sizeof: 16
+*******************************************
+struct: M3tPointScreen
+	sizeof: 16
+*******************************************
+struct: M3tQuad
+	sizeof: 16
+*******************************************
+template: M3tQuadArray
+	Tag: QUDA
+	name: Quad array
+	sizeof: 32
+	varElemSize: 16
+	Checksum: 220778
+*******************************************
+struct: M3tQuadSplit
+	sizeof: 48
+*******************************************
+struct: M3tQuaternion
+	sizeof: 16
+*******************************************
+struct: M3tRotation
+	sizeof: 16
+*******************************************
+struct: M3tSpriteArray
+	sizeof: 26
+*******************************************
+struct: M3tSpriteInstance
+	sizeof: 18
+*******************************************
+struct: M3tTextureCoord
+	sizeof: 8
+*******************************************
+template: M3tTextureCoordArray
+	Tag: TXCA
+	name: Texture Coordinate Array
+	sizeof: 32
+	varElemSize: 8
+	Checksum: 594970
+*******************************************
+template: M3tTextureMap
+	Tag: TXMP
+	name: Texture Map
+	sizeof: 172
+	varElemSize: 0
+	Checksum: 36794036343
+*******************************************
+template: M3tTextureMapAnimation
+	Tag: TXAN
+	name: Texture Map Animation
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 45282968455
+*******************************************
+template: M3tTextureMapArray
+	Tag: TXMA
+	name: Texture map array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 24056332176
+*******************************************
+template: M3tTextureMap_Big
+	Tag: TXMB
+	name: Texture Map Big
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 45283174994
+*******************************************
+template: M3tTextureMap_Proc
+	Tag: TXPC
+	name: Texture Procedure Data
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 763774
+*******************************************
+struct: M3tTri
+	sizeof: 12
+*******************************************
+template: M3tTriArray
+	Tag: M3TA
+	name: Triangle array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 194497
+*******************************************
+struct: M3tVector3D
+	sizeof: 12
+*******************************************
+template: M3tVector3DArray
+	Tag: VCRA
+	name: 3D Vector Array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 345913
+*******************************************
+template: MAtImpact
+	Tag: Impt
+	name: Impact
+	sizeof: 20
+	varElemSize: 0
+	Checksum: 282390
+*******************************************
+template: MAtMaterial
+	Tag: Mtrl
+	name: Material
+	sizeof: 20
+	varElemSize: 0
+	Checksum: 167437
+*******************************************
+struct: NMtSpawnPoint
+	sizeof: 16
+*******************************************
+template: NMtSpawnPointArray
+	Tag: NMSA
+	name: Network Spawn Point Array
+	sizeof: 32
+	varElemSize: 16
+	Checksum: 788892
+*******************************************
+template: OBJtConsoleClass
+	Tag: CONS
+	name: Console
+	sizeof: 144
+	varElemSize: 0
+	Checksum: 85270924253
+*******************************************
+template: OBJtDoorClass
+	Tag: DOOR
+	name: Door
+	sizeof: 108
+	varElemSize: 0
+	Checksum: 26599423335
+*******************************************
+struct: OBJtFurnGeom
+	sizeof: 12
+*******************************************
+template: OBJtFurnGeomArray
+	Tag: OFGA
+	name: Object Furn Geom Array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 83566969698
+*******************************************
+template: OBJtLSData
+	Tag: OBLS
+	name: Object LS Data
+	sizeof: 40
+	varElemSize: 0
+	Checksum: 749629
+*******************************************
+template: OBJtTriggerClass
+	Tag: TRIG
+	name: Trigger
+	sizeof: 116
+	varElemSize: 0
+	Checksum: 145438592300
+*******************************************
+template: OBJtTriggerEmitterClass
+	Tag: TRGE
+	name: Trigger Emitter
+	sizeof: 40
+	varElemSize: 0
+	Checksum: 36266490172
+*******************************************
+template: OBJtTurretClass
+	Tag: TURR
+	name: Turret
+	sizeof: 1608
+	varElemSize: 0
+	Checksum: 316893824446
+*******************************************
+struct: OBJtTurretParticleAttachment
+	sizeof: 76
+*******************************************
+template: OBtAnimation
+	Tag: OBAN
+	name: Object animation
+	sizeof: 128
+	varElemSize: 32
+	Checksum: 5114916
+*******************************************
+struct: OBtAnimationKeyFrame
+	sizeof: 32
+*******************************************
+struct: OBtDoorClass
+	sizeof: 24
+*******************************************
+template: OBtDoorClassArray
+	Tag: OBDC
+	name: Door class array
+	sizeof: 32
+	varElemSize: 24
+	Checksum: 33246071307
+*******************************************
+struct: OBtObjectSetup
+	sizeof: 240
+*******************************************
+template: OBtObjectSetupArray
+	Tag: OBOA
+	name: Starting Object Array
+	sizeof: 32
+	varElemSize: 240
+	Checksum: 82938791649
+*******************************************
+struct: ONtActionMarker
+	sizeof: 20
+*******************************************
+struct: ONtActionMarkerArray
+	sizeof: 644
+*******************************************
+struct: ONtAirConstants
+	sizeof: 32
+*******************************************
+struct: ONtAutoPrompt
+	sizeof: 68
+*******************************************
+struct: ONtAutofreezeConstants
+	sizeof: 8
+*******************************************
+template: ONtBodyPartImpacts
+	Tag: CBPI
+	name: Character Body Part Impacts
+	sizeof: 236
+	varElemSize: 0
+	Checksum: 51740530370
+*******************************************
+template: ONtBodyPartMaterials
+	Tag: CBPM
+	name: Character Body Part Material
+	sizeof: 84
+	varElemSize: 0
+	Checksum: 10395858207
+*******************************************
+struct: ONtCharacterAnimationImpact
+	sizeof: 130
+*******************************************
+struct: ONtCharacterAnimationImpacts
+	sizeof: 1972
+*******************************************
+struct: ONtCharacterAttackImpact
+	sizeof: 164
+*******************************************
+template: ONtCharacterClass
+	Tag: ONCC
+	name: Oni Character Class
+	sizeof: 3224
+	varElemSize: 0
+	Checksum: 5109581306351
+*******************************************
+template: ONtCharacterImpactArray
+	Tag: ONIA
+	name: Oni Character Impact Array
+	sizeof: 32
+	varElemSize: 164
+	Checksum: 2830234
+*******************************************
+struct: ONtCharacterParticle
+	sizeof: 88
+*******************************************
+template: ONtCharacterParticleArray
+	Tag: ONCP
+	name: Oni Character Particle Array
+	sizeof: 32
+	varElemSize: 88
+	Checksum: 3109665
+*******************************************
+template: ONtCharacterVariant
+	Tag: ONCV
+	name: Oni Character Variant
+	sizeof: 76
+	varElemSize: 0
+	Checksum: 170485
+*******************************************
+struct: ONtCorpse
+	sizeof: 1100
+*******************************************
+template: ONtCorpseArray
+	Tag: CRSA
+	name: Corpse Array
+	sizeof: 32
+	varElemSize: 1100
+	Checksum: 51896374476
+*******************************************
+struct: ONtCorpse_Data
+	sizeof: 940
+*******************************************
+struct: ONtCoverConstants
+	sizeof: 16
+*******************************************
+template: ONtDiaryPage
+	Tag: DPge
+	name: Diary Page
+	sizeof: 68
+	varElemSize: 0
+	Checksum: 33194403947
+*******************************************
+template: ONtFilm
+	Tag: FILM
+	name: Film
+	sizeof: 64
+	varElemSize: 24
+	Checksum: 48102073005
+*******************************************
+struct: ONtFilmKey
+	sizeof: 24
+*******************************************
+struct: ONtFlag
+	sizeof: 68
+*******************************************
+template: ONtFlagArray
+	Tag: ONFA
+	name: Imported Flag Node Array
+	sizeof: 32
+	varElemSize: 68
+	Checksum: 1772775
+*******************************************
+template: ONtGameSettings
+	Tag: ONGS
+	name: Oni Game Settings
+	sizeof: 3908
+	varElemSize: 0
+	Checksum: 36105142
+*******************************************
+struct: ONtHearingConstants
+	sizeof: 4
+*******************************************
+template: ONtHelpPage
+	Tag: HPge
+	name: Help Page
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 18441269563
+*******************************************
+struct: ONtIGUI_FontInfo
+	sizeof: 16
+*******************************************
+template: ONtIGUI_HUDHelp
+	Tag: IGHH
+	name: IGUI HUD Help
+	sizeof: 64
+	varElemSize: 68
+	Checksum: 38211049694
+*******************************************
+struct: ONtIGUI_HUDTextItem
+	sizeof: 68
+*******************************************
+template: ONtIGUI_Page
+	Tag: IGPG
+	name: IGUI Page
+	sizeof: 36
+	varElemSize: 0
+	Checksum: 76477335677
+*******************************************
+template: ONtIGUI_PageArray
+	Tag: IGPA
+	name: IGUI Page Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 20900088069
+*******************************************
+template: ONtIGUI_String
+	Tag: IGSt
+	name: IGUI String
+	sizeof: 408
+	varElemSize: 0
+	Checksum: 11318621989
+*******************************************
+template: ONtIGUI_StringArray
+	Tag: IGSA
+	name: IGUI String Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 20900127752
+*******************************************
+struct: ONtImagePlacement
+	sizeof: 12
+*******************************************
+struct: ONtInventoryConstants
+	sizeof: 4
+*******************************************
+template: ONtItemPage
+	Tag: IPge
+	name: Item Page
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 11064797626
+*******************************************
+struct: ONtJumpConstants
+	sizeof: 8
+*******************************************
+template: ONtKeyIcons
+	Tag: KeyI
+	name: Key Icons
+	sizeof: 48
+	varElemSize: 0
+	Checksum: 275939547053
+*******************************************
+struct: ONtLODConstants
+	sizeof: 20
+*******************************************
+template: ONtLevel
+	Tag: ONLV
+	name: Oni Game Level
+	sizeof: 772
+	varElemSize: 0
+	Checksum: 539951247011
+*******************************************
+template: ONtLevel_Descriptor
+	Tag: ONLD
+	name: Oni Game Level Descriptor
+	sizeof: 76
+	varElemSize: 0
+	Checksum: 266913
+*******************************************
+struct: ONtMarker
+	sizeof: 88
+*******************************************
+template: ONtMarkerArray
+	Tag: ONMA
+	name: Imported Marker Node Array
+	sizeof: 32
+	varElemSize: 88
+	Checksum: 1197945
+*******************************************
+struct: ONtMemoryConstants
+	sizeof: 24
+*******************************************
+struct: ONtObjectGunk
+	sizeof: 8
+*******************************************
+template: ONtObjectGunkArray
+	Tag: ONOA
+	name: Object Gunk Array
+	sizeof: 32
+	varElemSize: 8
+	Checksum: 27043257468
+*******************************************
+template: ONtObjectivePage
+	Tag: OPge
+	name: Objective Page
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 18441354235
+*******************************************
+struct: ONtPainConstants
+	sizeof: 172
+*******************************************
+struct: ONtShadowConstants
+	sizeof: 28
+*******************************************
+template: ONtSkyClass
+	Tag: ONSK
+	name: Oni Sky class
+	sizeof: 244
+	varElemSize: 0
+	Checksum: 89156620391
+*******************************************
+template: ONtSpawnArray
+	Tag: ONSA
+	name: Imported Spawn Array
+	sizeof: 32
+	varElemSize: 2
+	Checksum: 280116
+*******************************************
+template: ONtTextConsole
+	Tag: TxtC
+	name: Text Console
+	sizeof: 12
+	varElemSize: 0
+	Checksum: 7376505639
+*******************************************
+struct: ONtTrigger
+	sizeof: 416
+*******************************************
+template: ONtTriggerArray
+	Tag: ONTA
+	name: Trigger Array
+	sizeof: 32
+	varElemSize: 416
+	Checksum: 10550464
+*******************************************
+template: ONtVariantList
+	Tag: ONVL
+	name: Oni Variant List
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 22619145610
+*******************************************
+struct: ONtVisionConstants
+	sizeof: 28
+*******************************************
+template: ONtWeaponPage
+	Tag: WPge
+	name: Weapon Page
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 19047942581
+*******************************************
+template: OStBinaryData
+	Tag: OSBD
+	name: Oni Sound Binary Data
+	sizeof: 16
+	varElemSize: 0
+	Checksum: 89660
+*******************************************
+struct: PHtDebugInfo
+	sizeof: 10
+*******************************************
+struct: PHtDynamicSquare
+	sizeof: 1
+*******************************************
+struct: PHtRoomData
+	sizeof: 64
+*******************************************
+struct: PHtSquare
+	sizeof: 1
+*******************************************
+template: PStPartSpec
+	Tag: PSpc
+	name: Part Specification
+	sizeof: 84
+	varElemSize: 0
+	Checksum: 534088
+*******************************************
+struct: PStPartSpecDesc
+	sizeof: 8
+*******************************************
+template: PStPartSpecList
+	Tag: PSpL
+	name: Part Specification List
+	sizeof: 32
+	varElemSize: 8
+	Checksum: 838661
+*******************************************
+template: PStPastSpecUI
+	Tag: PSUI
+	name: Part Specifications UI
+	sizeof: 184
+	varElemSize: 0
+	Checksum: 4180417615611
+*******************************************
+struct: SStADPCMCOEFSET
+	sizeof: 4
+*******************************************
+struct: SStFormat
+	sizeof: 50
+*******************************************
+template: SStSoundData
+	Tag: SNDD
+	name: Sound Data
+	sizeof: 72
+	varElemSize: 0
+	Checksum: 430398
+*******************************************
+template: SStSubtitle
+	Tag: SUBT
+	name: Subtitle Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 289896
+*******************************************
+template: TMtErrorBindingArray
+	Tag: UUEA
+	name: Error Binding Array
+	sizeof: 32
+	varElemSize: 128
+	Checksum: 716476
+*******************************************
+template: TMtFloatArray
+	Tag: TMFA
+	name: Float Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 152356
+*******************************************
+template: TMtIndexArray
+	Tag: IDXA
+	name: Index Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 159887
+*******************************************
+template: TMtString
+	Tag: TStr
+	name: String
+	sizeof: 136
+	varElemSize: 0
+	Checksum: 25760
+*******************************************
+template: TMtStringArray
+	Tag: StNA
+	name: String Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 24050971936
+*******************************************
+struct: TMtTemplateRef
+	sizeof: 4
+*******************************************
+template: TMtTemplateRefArray
+	Tag: TMRA
+	name: Template Reference Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 472353
+*******************************************
+template: TRtAimingScreen
+	Tag: TRAS
+	name: Totoro Aiming Screen
+	sizeof: 36
+	varElemSize: 0
+	Checksum: 8491477296
+*******************************************
+template: TRtAnimation
+	Tag: TRAM
+	name: Totoro Animation Sequence
+	sizeof: 392
+	varElemSize: 0
+	Checksum: 70837389592
+*******************************************
+template: TRtAnimationCollection
+	Tag: TRAC
+	name: Animation Collection
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 65077377839
+*******************************************
+struct: TRtAnimationCollectionPart
+	sizeof: 12
+*******************************************
+struct: TRtAttack
+	sizeof: 32
+*******************************************
+struct: TRtAttackBound
+	sizeof: 32
+*******************************************
+struct: TRtAttackExtent
+	sizeof: 12
+*******************************************
+struct: TRtBlur
+	sizeof: 12
+*******************************************
+template: TRtBody
+	Tag: TRCM
+	name: Totoro Quaternion Body
+	sizeof: 104
+	varElemSize: 0
+	Checksum: 152787879246
+*******************************************
+template: TRtBodySet
+	Tag: TRBS
+	name: Totoro Body Set
+	sizeof: 28
+	varElemSize: 0
+	Checksum: 11317428793
+*******************************************
+template: TRtBodyTextures
+	Tag: TRMA
+	name: Texture Map Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 24056327511
+*******************************************
+struct: TRtExtentInfo
+	sizeof: 232
+*******************************************
+struct: TRtExtentRing
+	sizeof: 156
+*******************************************
+template: TRtFacingTable
+	Tag: TRFT
+	name: Totoro Facing Table
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 139695
+*******************************************
+template: TRtGeometryArray
+	Tag: TRGA
+	name: Totoro Quaternion Body Geometry Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 22018728184
+*******************************************
+struct: TRtIndexBlock
+	sizeof: 4
+*******************************************
+template: TRtIndexBlockArray
+	Tag: TRIA
+	name: Totoro Quaternion Body Index Array
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 705666
+*******************************************
+struct: TRtParticle
+	sizeof: 24
+*******************************************
+struct: TRtPosition
+	sizeof: 8
+*******************************************
+template: TRtScreenCollection
+	Tag: TRSC
+	name: Screen (aiming) Collection
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 24049642263
+*******************************************
+struct: TRtTakeDamage
+	sizeof: 4
+*******************************************
+template: TRtTranslationArray
+	Tag: TRTA
+	name: Totoro Quaternion Body Translation Array
+	sizeof: 32
+	varElemSize: 12
+	Checksum: 481768
+*******************************************
+template: TStFont
+	Tag: TSFT
+	name: Font
+	sizeof: 1056
+	varElemSize: 4
+	Checksum: 97619402474
+*******************************************
+template: TStFontFamily
+	Tag: TSFF
+	name: Font Family
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 45272025226
+*******************************************
+struct: TStFontInfo
+	sizeof: 16
+*******************************************
+template: TStFontLanguage
+	Tag: TSFL
+	name: Font Language
+	sizeof: 328
+	varElemSize: 0
+	Checksum: 581161
+*******************************************
+struct: TStGlyph
+	sizeof: 20
+*******************************************
+template: TStGlyphArray
+	Tag: TSGA
+	name: Glyph Array
+	sizeof: 5128
+	varElemSize: 0
+	Checksum: 2772632
+*******************************************
+struct: UUtErrorBinding
+	sizeof: 128
+*******************************************
+struct: UVtData
+	sizeof: 64
+*******************************************
+template: UVtDataList
+	Tag: UVDL
+	name: UV Data List
+	sizeof: 32
+	varElemSize: 64
+	Checksum: 661221
+*******************************************
+struct: WMtCursor
+	sizeof: 8
+*******************************************
+template: WMtCursorList
+	Tag: WMCL
+	name: WM Cursor List
+	sizeof: 32
+	varElemSize: 8
+	Checksum: 643190
+*******************************************
+template: WMtDialogData
+	Tag: WMDD
+	name: WM Dialog Data
+	sizeof: 288
+	varElemSize: 292
+	Checksum: 120261047236
+*******************************************
+struct: WMtDialogItemData
+	sizeof: 292
+*******************************************
+template: WMtMenuBarData
+	Tag: WMMB
+	name: WM Menu Bar
+	sizeof: 32
+	varElemSize: 4
+	Checksum: 29293831991
+*******************************************
+template: WMtMenuData
+	Tag: WMM_
+	name: WM Menu
+	sizeof: 96
+	varElemSize: 68
+	Checksum: 793144
+*******************************************
+struct: WMtMenuItemData
+	sizeof: 68
+*******************************************
+struct: WPtMarker
+	sizeof: 24
+*******************************************
+struct: WPtParticleAttachment
+	sizeof: 80
+*******************************************
+struct: WPtRecoil
+	sizeof: 20
+*******************************************
+struct: WPtSprite
+	sizeof: 12
+*******************************************
+template: WPtWeaponClass
+	Tag: ONWC
+	name: Oni Weapon Class
+	sizeof: 1820
+	varElemSize: 0
+	Checksum: 1733621247669
+*******************************************

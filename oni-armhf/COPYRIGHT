@@ -1,0 +1,143 @@
+================================================================================
+ Oni for ARM — Copyright, Provenance, and Licensing Notice
+================================================================================
+
+This repository is NOT a single work under a single license. It is a layered
+combination of code from several independent copyright holders. This file
+documents what is owned by whom and under what terms it is provided. Read it 
+before assuming any file here is freely licensed.
+
+Nothing in this file grants you rights to the underlying game "Oni" or its
+data. To play, you must supply your own legally-obtained copy of Oni and its
+GameDataFolder. This project distributes only SOURCE CODE and a Linux/ARM port.
+
+--------------------------------------------------------------------------------
+ 1. Bungie engine and game source  (the overwhelming majority of this repo)
+--------------------------------------------------------------------------------
+
+Directories:  BungieFrameWork/ , OniProj/OniGameSource/ , OniProj/OniWin32Projs/
+              OniProj/OniMWProjects/ , OniProj/OniResources/
+Notices:      "Copyright (c) Bungie Software 1997"..."2000" (200+ files)
+
+STATUS: All rights reserved by the original rights holder. NO open-source
+license grant is known to exist for this code.
+
+The Oni engine ("BungieFrameWork") and game source were released to the
+Internet Archive in 2021 (https://archive.org/details/oni-source). That release
+made the source *available for viewing*; it was NOT accompanied by any formal
+license (MIT, GPL, or otherwise) granting rights to copy, modify, or
+redistribute. The "Oni" intellectual property is understood to rest with
+Take-Two Interactive / Rockstar (Oni was published by Gathering of Developers),
+so it is not even settled that Bungie held the authority to release the code.
+
+Consequently:
+  * This code is treated as All-Rights-Reserved third-party material.
+  * The port author claims NO ownership of it and has NOT relicensed it.
+  * Original Bungie copyright headers are preserved intact throughout the tree
+    and MUST NOT be removed.
+  * Use of this material is at your own legal risk. If a rights holder objects,
+    honor that.
+
+--------------------------------------------------------------------------------
+ 2. Third-party components (each retains its own, separate license)
+--------------------------------------------------------------------------------
+
+  * libtiff             — Copyright (c) 1988-1992 Sam Leffler / Silicon Graphics.
+                          Permissive (BSD-style) license; see the per-file
+                          notices within the image-loading sources.
+  * OpenGL / GLU headers— Copyright (c) 1991-1992 Silicon Graphics, Inc.
+                          SGI free-software license terms in the header files.
+  * gl4es               — Copyright (c) 2013-2018 Ryan Hileman, Sebastien
+                          Chevalier. MIT License. Full text: build/gl4es-src/LICENSE.
+                          Redistributed ARM binaries: build/gl4es.armhf-*.so.1
+
+--------------------------------------------------------------------------------
+ 3. Port work — original contributions of the ARM/SDL2 Linux port  (2026)
+--------------------------------------------------------------------------------
+
+Copyright (c) 2026 Cronocide <github@cronocide.com>.
+
+These files are the original work of the port author and are the ONLY files in
+this repository over which the port author asserts copyright. They are provided
+under the MIT License (see §5). This claim is deliberately scoped to these
+files and does NOT extend to any Bungie or third-party material they interface
+with.
+
+New files authored for the port (100% original):
+
+  OniProj/OniGameSource/Platform_Linux/Oni_Platform_SDL.c
+  OniProj/OniGameSource/Platform_Linux/ONi_Platform_Linux.h
+  BungieFrameWork/BFW_Source/BFW_Utility/Platform_Linux/BFW_Platform_Linux.c
+  BungieFrameWork/BFW_Source/BFW_FileManager/Platform_Linux/BFW_FileManager_Linux.c
+  BungieFrameWork/BFW_Source/BFW_LocalInput/Platform_Linux/BFW_LI_Platform_Linux.c
+  BungieFrameWork/BFW_Source/BFW_LocalInput/Platform_Linux/BFW_LI_Platform_Linux.h
+  BungieFrameWork/BFW_Source/BFW_SoundSystem2/Platform_Linux/BFW_SS2_Platform_Linux.c
+  BungieFrameWork/BFW_Source/BFW_SoundSystem2/Platform_Linux/BFW_SS2_Platform_Linux.h
+  BungieFrameWork/BFW_Source/BFW_Motoko/Engines/DrawEngine/OpenGL/gl_sdl.c
+  Makefile
+  build/Dockerfile.armhf
+  build/Dockerfile.debug
+  build/docker-build.sh
+  build/sdltest.c
+  .github/workflows/release.yml
+  README.md
+  COPYRIGHT  (this file)
+
+Existing Bungie files MODIFIED for the port (see §3a for the treatment). The
+port author's copyright extends ONLY to the modifications, not the underlying
+file:
+
+  BungieFrameWork/BFW_Headers/BFW.h
+  BungieFrameWork/BFW_Headers/BFW_Motoko.h
+  BungieFrameWork/BFW_Source/BFW_Motoko/Engines/DrawEngine/OpenGL/gl_utility.c
+  BungieFrameWork/BFW_Source/BFW_Motoko/Manager/Motoko_Texture.c
+  BungieFrameWork/BFW_Source/BFW_TextSystem/BFW_TextSystem.c
+  BungieFrameWork/BFW_Source/BFW_Akira/BFW_Akira.c
+  OniProj/OniGameSource/Oni_TextureMaterials.c
+
+--------------------------------------------------------------------------------
+ 4. Generated / derivative files
+--------------------------------------------------------------------------------
+
+  OniProj/OniGameSource/templatechecksum.c
+  OniProj/OniWin32Projs/TEVCProj/templatechecksum.c
+
+These are machine-generated from Bungie template definitions. As derivatives of
+Bungie material they inherit the status in §1, NOT the port author's license.
+
+--------------------------------------------------------------------------------
+ 5. License for the port author's original contributions
+--------------------------------------------------------------------------------
+
+The files enumerated in §3 (new files, and the modifications within modified
+files) are licensed as follows:
+
+    MIT License
+
+    Copyright (c) 2026 Cronocide
+
+    Permission is hereby granted, free of charge, to any person obtaining a
+    copy of this software and associated documentation files (the "Software"),
+    to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense,
+    and/or sell copies of the Software, and to permit persons to whom the
+    Software is furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+    DEALINGS IN THE SOFTWARE.
+
+This MIT grant applies ONLY to the §3 contributions. It does not, and cannot,
+license the Bungie material in §1 or the third-party material in §2.
+
+================================================================================
+ This notice documents provenance to the best of the port author's knowledge;
+ it is not legal advice and does not adjudicate the rights in §1.
+================================================================================

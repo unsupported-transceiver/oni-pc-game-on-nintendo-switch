@@ -1,0 +1,131 @@
+# =============================================================================
+# Makefile.switch - Oni engine static library for Nintendo Switch (AArch32)
+#
+# Builds build-switch/liboniengine.a: the full game engine (same sources as
+# the Linux/armhf Makefile) + the SDL2-mini shim (SwitchSupport/sdl_switch.c)
+# + gl4es (fixed-pipeline GL -> GLES2), compiled with devkitARM inside the
+# vita2hos toolchain container.
+#
+# The platform layer stays the Linux one: ONI_SWITCH=1 compiles out the few
+# desktop-only pieces (execinfo crash handler, mmap), and the shim satisfies
+# every SDL2/GL/EGL dependency.
+#
+# Paths (default layout: all repos side by side in one folder):
+#   LIBNX32  ../libnx32/prefix   (built by libnx32/build.sh)
+#   MESA32   ../mesa32/prefix    (built by mesa32/build.sh)
+#   GL4ES    ../gl4es
+#
+# Run inside the container, e.g.:
+#   docker run --rm -v $(pwd)/..:/src -w /src/oni-armhf \
+#     ghcr.io/vita2hos/devcontainer/vita2hos:latest \
+#     bash -lc 'make -f Makefile.switch -j$(nproc)'
+# =============================================================================
+
+LIBNX32 ?= ../libnx32/prefix
+MESA32  ?= ../mesa32/prefix
+GL4ES   ?= ../gl4es
+
+# ---- reuse the Linux Makefile's source discovery and include tree ----------
+include Makefile
+
+# ---- toolchain -------------------------------------------------------------
+CROSS   := arm-none-eabi-
+CC      := $(CROSS)gcc
+AR      := $(CROSS)ar
+
+# AArch32 Horizon ABI (must match libnx32/newlib and mesa32: softfp, PIE)
+SW_ARCH := -march=armv8-a+crc+crypto -mtune=cortex-a57 -mfloat-abi=softfp \
+	-mfpu=neon-fp-armv8 -mtp=soft -fPIE -ftls-model=local-exec
+
+# ---- defines ---------------------------------------------------------------
+# UUmPlatform_Linux is kept deliberately: the whole Linux platform layer is
+# reused through the shim. ONI_SWITCH=1 compiles out desktop-only pieces.
+SW_DEFINES := \
+	-DUUmPlatform=UUmPlatform_Linux \
+	-DUUmProcessor=UUmProcessor_ARM \
+	-DUUmCompiler=UUmCompiler_GCC \
+	-DSHIPPING_VERSION=1 \
+	-DDEBUGGING=0 \
+	-DDEBUG_EXTERNAL=0 \
+	-DCONSOLE_DEBUGGING_COMMANDS=1 \
+	-D__ONADA__ \
+	-DONI_SWITCH=1 \
+	-D__SWITCH__
+
+# ---- flags -----------------------------------------------------------------
+SW_CFLAGS := \
+	-std=gnu99 \
+	-fno-short-enums \
+	-O2 \
+	-fno-strict-aliasing \
+	-fwrapv \
+	-fcommon \
+	-Wno-multichar \
+	-Wno-error=incompatible-pointer-types \
+	-Wno-error=implicit-function-declaration \
+	-Wno-error=implicit-int \
+	$(SW_ARCH) \
+	-include BFW.h \
+	$(SW_DEFINES) \
+	$(INCLUDES) \
+	-I$(ROOT)/SwitchSupport \
+	-I$(LIBNX32)/include \
+	-I$(MESA32)/include \
+	-I$(GL4ES)/include
+
+# gl4es: static, no X11/EGL of its own (the shim owns the GLES2 context),
+# GLES2 backend by default
+GL4ES_CFLAGS := \
+	-std=gnu99 \
+	-O2 \
+	-fno-strict-aliasing \
+	-fwrapv \
+	-fcommon \
+	$(SW_ARCH) \
+	-DNOEGL -DNOX11 -DNO_GBM -DDEFAULT_ES=2 -DSTATICLIB -DNO_LOADER -DNO_INIT_CONSTRUCTOR -D__SWITCH__ \
+	-I$(GL4ES)/include \
+	-I$(GL4ES)/src \
+	-I$(GL4ES)/src/util \
+	-I$(MESA32)/include \
+	-I$(ROOT)/SwitchSupport
+
+# ---- objects ----------------------------------------------------------------
+SW_OBJDIR   := $(ROOT)/build-switch/obj
+SW_LIB      := $(ROOT)/build-switch/liboniengine.a
+
+ENGINE_OBJ  := $(patsubst $(ROOT)/%.c,$(SW_OBJDIR)/engine/%.o,$(SOURCES))
+SHIM_OBJ    := $(SW_OBJDIR)/SwitchSupport/sdl_switch.o
+GL4ES_SRC   := $(shell find $(GL4ES)/src/gl -name '*.c') $(GL4ES)/src/glx/hardext.c
+GL4ES_OBJ   := $(patsubst $(GL4ES)/%.c,$(SW_OBJDIR)/gl4es/%.o,$(GL4ES_SRC))
+
+# =============================================================================
+# rules
+# =============================================================================
+# the included Makefile's "all" comes first in the file; make ours the default
+.DEFAULT_GOAL := lib
+
+.PHONY: lib clean-switch
+lib: $(SW_LIB)
+
+$(SW_LIB): $(ENGINE_OBJ) $(SHIM_OBJ) $(GL4ES_OBJ)
+	@mkdir -p $(dir $@)
+	$(AR) rcs $@ $^
+	@echo "Built $@ ($(words $^) objects)"
+
+$(SW_OBJDIR)/engine/%.o: $(ROOT)/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(SW_CFLAGS) -c $< -o $@
+
+# the engine's main() collides with the port's own main(): rename it
+$(SW_OBJDIR)/engine/OniProj/OniGameSource/Oni.o: SW_CFLAGS += -Dmain=oni_engine_main
+
+$(SW_OBJDIR)/SwitchSupport/%.o: $(ROOT)/SwitchSupport/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(SW_CFLAGS) -c $< -o $@
+
+$(SW_OBJDIR)/gl4es/%.o: $(GL4ES)/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(GL4ES_CFLAGS) -c $< -o $@
+
+clean-switch:
+	rm -rf $(ROOT)/build-switch

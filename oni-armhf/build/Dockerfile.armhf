@@ -1,0 +1,31 @@
+# Derived PortMaster builder image that adds a 32-bit ARM (armhf / ARMv7-A)
+# cross-toolchain on top of the official aarch64 builder.
+#
+# WHY: Oni is built as a 32-bit ARM binary (ILP32, void*=4 bytes) so the on-disk
+# template data layout matches memory without an LP64 rework (see AGENTS.md §0/§5.1).
+# The official PortMaster builder only ships aarch64 and x86_64 — neither can
+# produce armhf out of the box — so we layer the armhf cross-toolchain + armhf
+# SDL2/GL dev libs here.
+#
+# Build (from repo root, on an x86_64 host with qemu-user-static registered):
+#   sudo docker build --platform=linux/arm64 -t oni-armhf-builder -f build/Dockerfile.armhf .
+#
+# All package versions below were confirmed available in the base image's repos:
+#   gcc-arm-linux-gnueabihf 9.3, libsdl2-dev:armhf 2.0.10, libgl1-mesa-dev:armhf 21.2.6
+FROM ghcr.io/monkeyx-net/portmaster-build-templates/portmaster-builder:aarch64-latest
+
+RUN dpkg --add-architecture armhf \
+ && apt-get update \
+ && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+        crossbuild-essential-armhf \
+        libsdl2-dev:armhf \
+        libgl1-mesa-dev:armhf \
+        libgbm-dev:armhf \                                                                                                                                                                                                
+        libdrm-dev:armhf \    
+        pkg-config \
+ && rm -rf /var/lib/apt/lists/*
+
+# Point pkg-config at the armhf .pc files so `make` finds armhf SDL2/GL.
+ENV PKG_CONFIG_PATH=/usr/lib/arm-linux-gnueabihf/pkgconfig
+ENV PKG_CONFIG_LIBDIR=/usr/lib/arm-linux-gnueabihf/pkgconfig:/usr/share/pkgconfig
+ENV CROSS_PREFIX=arm-linux-gnueabihf-

@@ -1,0 +1,2551 @@
+Struct:AI2tBehavior(724)
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: turning_nimbleness(0) 		TEcTypeKind_4Byte(4)
+		regular: dazed_minframes(0) 		TEcTypeKind_2Byte(2)
+		regular: dazed_maxframes(0) 		TEcTypeKind_2Byte(2)
+		regular: dodge_react_frames(0) 		TEcTypeKind_4Byte(4)
+		regular: dodge_time_scale(0) 		TEcTypeKind_4Byte(4)
+		regular: dodge_weight_scale(0) 		TEcTypeKind_4Byte(4)
+		regular: combat_parameters(0) 		Struct:AI2tCombatParameters(364)
+		regular: default_combat_id(0) 		TEcTypeKind_2Byte(2)
+		regular: default_melee_id(0) 		TEcTypeKind_2Byte(2)
+		regular: vocalizations(0) 		Struct:AI2tVocalizationTable(332)
+***
+Struct:AI2tCombatParameters(364)
+		regular: targeting_params(0) 		Struct:AI2tTargetingParameters(28)
+		regular: shooting_skill(0) [] 			Struct:AI2tShootingSkill(24)
+		regular: dead_makesure_delay(0) 		TEcTypeKind_4Byte(4)
+		regular: investigate_body_delay(0) 		TEcTypeKind_4Byte(4)
+		regular: lost_contact_delay(0) 		TEcTypeKind_4Byte(4)
+		regular: dead_taunt_percentage(0) 		TEcTypeKind_4Byte(4)
+		regular: gun_pickup_percentage(0) 		TEcTypeKind_4Byte(4)
+		regular: gun_runningpickup_percentage(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:AI2tShootingSkill(24)
+		regular: recoil_compensation(0) 		TEcTypeKind_4Byte(4)
+		regular: best_aiming_angle(0) 		TEcTypeKind_4Byte(4)
+		regular: shot_error(0) 		TEcTypeKind_4Byte(4)
+		regular: shot_decay(0) 		TEcTypeKind_4Byte(4)
+		regular: gun_inaccuracy(0) 		TEcTypeKind_4Byte(4)
+		regular: delay_min(0) 		TEcTypeKind_2Byte(2)
+		regular: delay_max(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:AI2tTargetingParameters(28)
+		regular: startle_miss_angle(0) 		TEcTypeKind_4Byte(4)
+		regular: startle_miss_distance(0) 		TEcTypeKind_4Byte(4)
+		regular: predict_amount(0) 		TEcTypeKind_4Byte(4)
+		regular: predict_positiondelayframes(0) 		TEcTypeKind_4Byte(4)
+		regular: predict_delayframes(0) 		TEcTypeKind_4Byte(4)
+		regular: predict_velocityframes(0) 		TEcTypeKind_4Byte(4)
+		regular: predict_trendframes(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:AI2tVocalizationTable(332)
+		regular: sound_chance(0) [] 			TEcTypeKind_1Byte(1)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+		regular: sound_name(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:AI2tWeaponParameters(128)
+		regular: targeting_flags(0) 		TEcTypeKind_4Byte(4)
+		regular: shooter_inversematrix(0) 		Struct:M3tMatrix4x3(48)
+		regular: shooterdir_gunspace(0) 		Struct:M3tVector3D(12)
+		regular: shooter_perpoffset_gunspace(0) 		Struct:M3tVector3D(12)
+		regular: prediction_speed(0) 		TEcTypeKind_4Byte(4)
+		regular: burst_radius(0) 		TEcTypeKind_4Byte(4)
+		regular: aim_radius(0) 		TEcTypeKind_4Byte(4)
+		regular: detection_volume(0) 		TEcTypeKind_4Byte(4)
+		regular: min_safe_distance(0) 		TEcTypeKind_4Byte(4)
+		regular: max_range(0) 		TEcTypeKind_4Byte(4)
+		regular: max_startle_misses(0) 		TEcTypeKind_2Byte(2)
+		regular: shootskill_index(0) 		TEcTypeKind_2Byte(2)
+		regular: melee_assist_timer(0) 		TEcTypeKind_4Byte(4)
+		regular: ballistic_speed(0) 		TEcTypeKind_4Byte(4)
+		regular: ballistic_gravity(0) 		TEcTypeKind_4Byte(4)
+		regular: dodge_pattern_length(0) 		TEcTypeKind_4Byte(4)
+		regular: dodge_pattern_base(0) 		TEcTypeKind_4Byte(4)
+		regular: dodge_pattern_angle(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:AItCharacterSetup(352)
+		regular: playerName(0) [] 			TEcTypeKind_1Byte(1)
+		regular: defaultScriptID(0) 		TEcTypeKind_2Byte(2)
+		regular: defaultFlagID(0) 		TEcTypeKind_2Byte(2)
+		regular: flags(0) 		TEcTypeKind_2Byte(2)
+		regular: teamNumber(0) 		TEcTypeKind_2Byte(2)
+		regular: characterClass(0) * ONtCharacterClass
+		regular: variable(0) [] 			TEcTypeKind_1Byte(1)
+		regular: scripts(0) 		Struct:AItScriptTable(260)
+		regular: weapon(0) * WPtWeaponClass
+		regular: ammo(0) 		TEcTypeKind_2Byte(2)
+		regular: leaveAmmo(0) 		TEcTypeKind_2Byte(2)
+		regular: leaveClips(0) 		TEcTypeKind_2Byte(2)
+		regular: leaveHypos(0) 		TEcTypeKind_2Byte(2)
+		regular: leaveCells(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:AItCharacterSetupArray(32)
+	Tag: ASIA
+	Desc: AI Character Setup Array
+	Persistent Size: 384
+	VarElem Size: 352
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numCharacterSetups(30) 		TEcTypeKind_2Byte(2)
+		vararray: characterSetups(32) 		Struct:AItCharacterSetup(352)
+***
+Struct:AItScriptTable(260)
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: spawn_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: combat_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: die_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: alarm_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: hurt_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: defeated_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: outofammo_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: nopath_name(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:AItScriptTriggerClass(84)
+		regular: id(0) 		TEcTypeKind_2Byte(2)
+		regular: flagID(0) 		TEcTypeKind_2Byte(2)
+		regular: type(0) 		TEcTypeKind_2Byte(2)
+		regular: flags(0) 		TEcTypeKind_2Byte(2)
+		regular: team(0) 		TEcTypeKind_2Byte(2)
+		regular: refRestrict(0) 		TEcTypeKind_2Byte(2)
+		regular: radius_h(0) 		TEcTypeKind_4Byte(4)
+		regular: radius_v(0) 		TEcTypeKind_4Byte(4)
+		regular: refName(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:AItScriptTriggerClassArray(32)
+	Tag: RTIA
+	Desc: AI script trigger array
+	Persistent Size: 116
+	VarElem Size: 84
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numTriggers(30) 		TEcTypeKind_2Byte(2)
+		vararray: triggers(32) 		Struct:AItScriptTriggerClass(84)
+***
+Struct:AItWaypoint(28)
+		regular: waypoint(0) 		Struct:M3tPoint3D(12)
+		regular: up(0) 		Struct:M3tVector3D(12)
+		regular: ref(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:AItWaypointArray(32)
+	Tag: AWIA
+	Desc: AI Imported Waypoint Array
+	Persistent Size: 60
+	VarElem Size: 28
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numWaypoints(30) 		TEcTypeKind_2Byte(2)
+		vararray: waypoints(32) 		Struct:AItWaypoint(28)
+***
+Struct:AKtAdjacency(12)
+		regular: adjacentBNVIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: adjacentGQIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: adjacencyFlags(0) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtAdjacencyArray(32)
+	Tag: AAKA
+	Desc: Adjacency Array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numAdjacenies(28) 		TEcTypeKind_4Byte(4)
+		vararray: adjacencies(32) 		Struct:AKtAdjacency(12)
+***
+Struct:AKtAlphaBSPTree_Node(16)
+		regular: gqIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: planeEquIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: posNodeIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: negNodeIndex(0) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtAlphaBSPTree_NodeArray(32)
+	Tag: ANBA
+	Desc: bsp tree node Array
+	Persistent Size: 48
+	VarElem Size: 16
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numNodes(28) 		TEcTypeKind_4Byte(4)
+		vararray: nodes(32) 		Struct:AKtAlphaBSPTree_Node(16)
+***
+Struct:AKtBNVNode(116)
+		regular: bspRootNode(0) 		TEcTypeKind_4Byte(4)
+		regular: index(0) 		TEcTypeKind_4Byte(4)
+		regular: sideStartIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: sideEndIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: childIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: nextIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: pathnodeIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: roomData(0) 		Struct:PHtRoomData(64)
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: stairPlane(0) 		Struct:M3tPlaneEquation(16)
+		regular: stairHeight(0) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtBNVNodeArray(32)
+	Tag: AVKA
+	Desc: BNV Node Array
+	Persistent Size: 148
+	VarElem Size: 116
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numNodes(28) 		TEcTypeKind_4Byte(4)
+		vararray: nodes(32) 		Struct:AKtBNVNode(116)
+***
+Template:AKtBNVNodeSideArray(32)
+	Tag: ABKA
+	Desc: Side Array
+	Persistent Size: 60
+	VarElem Size: 28
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numSides(28) 		TEcTypeKind_4Byte(4)
+		vararray: sides(32) 		Struct:AKtBNVNode_Side(28)
+***
+Struct:AKtBNVNode_Side(28)
+		regular: planeEquIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: adjacencyStartIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: adjacencyEndIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: ghostGQStartIndIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: ghostGQEndIndIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: bnvQuadStartIndIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: bnvQuadEndIndIndex(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:AKtBNV_BSPNode(12)
+		regular: planeEquIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: posNodeIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: negNodeIndex(0) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtBSPNodeArray(32)
+	Tag: PBKA
+	Desc: BSP node Array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numNodes(30) 		TEcTypeKind_2Byte(2)
+		vararray: nodes(32) 		Struct:AKtBNV_BSPNode(12)
+***
+Struct:AKtDoorFrame(52)
+		regular: gq_index(0) 		TEcTypeKind_4Byte(4)
+		regular: bBox(0) 		Struct:M3tBoundingBox_MinMax(24)
+		regular: position(0) 		Struct:M3tPoint3D(12)
+		regular: facing(0) 		TEcTypeKind_4Byte(4)
+		regular: width(0) 		TEcTypeKind_4Byte(4)
+		regular: height(0) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtDoorFrameArray(32)
+	Tag: ADKA
+	Desc: Door Frame Array
+	Persistent Size: 84
+	VarElem Size: 52
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: door_count(28) 		TEcTypeKind_4Byte(4)
+		vararray: door_frames(32) 		Struct:AKtDoorFrame(52)
+***
+Template:AKtEnvironment(128)
+	Tag: VEKA
+	Desc: Akira Environment
+	Persistent Size: 128
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pointArray(8) * M3tPoint3DArray
+		regular: planeArray(12) * M3tPlaneEquationArray
+		regular: textureCoordArray(16) * M3tTextureCoordArray
+		regular: gqGeneralArray(20) * AKtGQGeneralArray
+		regular: gqRenderArray(24) * AKtGQRenderArray
+		regular: gqCollisionArray(28) * AKtGQCollisionArray
+		regular: gqDebugArray(32) * AKtGQDebugArray
+		regular: textureMapArray(36) * M3tTextureMapArray
+		regular: bnvNodeArray(40) * AKtBNVNodeArray
+		regular: bnvSideArray(44) * AKtBNVNodeSideArray
+		regular: envQuadRemapIndices(48) * TMtIndexArray
+		regular: envQuadRemaps(52) * TMtIndexArray
+		regular: bspNodeArray(56) * AKtBSPNodeArray
+		regular: alphaBSPNodeArray(60) * AKtAlphaBSPTree_NodeArray
+		regular: octTree(64) * AKtOctTree
+		regular: adjacencyArray(68) * AKtAdjacencyArray
+		regular: door_frames(72) * AKtDoorFrameArray
+		regular: bbox(76) 		Struct:M3tBoundingBox_MinMax(24)
+		regular: visible_bbox(100) 		Struct:M3tBoundingBox_MinMax(24)
+		regular: inchesPerPixel(124) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtGQCollisionArray(32)
+	Tag: CQGA
+	Desc: Gunk Quad Collision Array
+	Persistent Size: 60
+	VarElem Size: 28
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numGQs(28) 		TEcTypeKind_4Byte(4)
+		vararray: gqCollision(32) 		Struct:AKtGQ_Collision(28)
+***
+Template:AKtGQDebugArray(32)
+	Tag: BDGA
+	Desc: Gunk Quad Debug Array
+	Persistent Size: 40
+	VarElem Size: 8
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numGQs(28) 		TEcTypeKind_4Byte(4)
+		vararray: gqDebug(32) 		Struct:AKtGQ_Debug(8)
+***
+Template:AKtGQGeneralArray(32)
+	Tag: GQGA
+	Desc: Gunk Quad General Array
+	Persistent Size: 88
+	VarElem Size: 56
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numGQs(28) 		TEcTypeKind_4Byte(4)
+		vararray: gqGeneral(32) 		Struct:AKtGQ_General(56)
+***
+Template:AKtGQMaterial(16)
+	Tag: MQGA
+	Desc: Gunk Quad Material
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: damage(8) 		TEcTypeKind_2Byte(2)
+		regular: effectTime(10) 		TEcTypeKind_2Byte(2)
+		regular: stateTimer(12) 		TEcTypeKind_2Byte(2)
+		regular: contactTimer(14) 		TEcTypeKind_2Byte(2)
+***
+Template:AKtGQRenderArray(32)
+	Tag: RQGA
+	Desc: Gunk Quad Render Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numGQs(28) 		TEcTypeKind_4Byte(4)
+		vararray: gqRender(32) 		Struct:AKtGQ_Render(4)
+***
+Struct:AKtGQ_Collision(28)
+		regular: planeEquIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: bBox(0) 		Struct:M3tBoundingBox_MinMax(24)
+***
+Struct:AKtGQ_Debug(8)
+		regular: object_name(0) 		TEcTypeKind_4Byte(4)
+		regular: file_name(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:AKtGQ_General(56)
+		regular: m3Quad(0) 		Struct:M3tQuadSplit(48)
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: object_tag(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:AKtGQ_Render(4)
+		regular: textureMapIndex(0) 		TEcTypeKind_2Byte(2)
+		regular: alpha(0) 		TEcTypeKind_2Byte(2)
+***
+Template:AKtOctTree(28)
+	Tag: TOKA
+	Desc: Oct tree
+	Persistent Size: 28
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: interiorNodeArray(8) * AKtOctTree_InteriorNodeArray
+		regular: leafNodeArray(12) * AKtOctTree_LeafNodeArray
+		regular: qtNodeArray(16) * AKtQuadTree_NodeArray
+		regular: gqIndices(20) * TMtIndexArray
+		regular: bnvIndices(24) * TMtIndexArray
+***
+Struct:AKtOctTree_InteriorNode(32)
+		regular: children(0) [] 			TEcTypeKind_4Byte(4)
+***
+Template:AKtOctTree_InteriorNodeArray(32)
+	Tag: TITO
+	Desc: Oct tree interior node Array
+	Persistent Size: 64
+	VarElem Size: 32
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numNodes(28) 		TEcTypeKind_4Byte(4)
+		vararray: nodes(32) 		Struct:AKtOctTree_InteriorNode(32)
+***
+Struct:AKtOctTree_LeafNode(36)
+		regular: gqIndirectIndex_Encode(0) 		TEcTypeKind_4Byte(4)
+		regular: adjInfo(0) [] 			TEcTypeKind_4Byte(4)
+		regular: dim_Encode(0) 		TEcTypeKind_4Byte(4)
+		regular: bnvIndirectIndex_Encode(0) 		TEcTypeKind_4Byte(4)
+***
+Template:AKtOctTree_LeafNodeArray(32)
+	Tag: FLTO
+	Desc: Oct tree leaf node Array
+	Persistent Size: 68
+	VarElem Size: 36
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numNodes(28) 		TEcTypeKind_4Byte(4)
+		vararray: nodes(32) 		Struct:AKtOctTree_LeafNode(36)
+***
+Struct:AKtQuadTree_Node(16)
+		regular: children(0) [] 			TEcTypeKind_4Byte(4)
+***
+Template:AKtQuadTree_NodeArray(32)
+	Tag: ANTQ
+	Desc: Quad tree node Array
+	Persistent Size: 48
+	VarElem Size: 16
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numNodes(28) 		TEcTypeKind_4Byte(4)
+		vararray: nodes(32) 		Struct:AKtQuadTree_Node(16)
+***
+Template:BDtBinaryData(16)
+	Tag: ANIB
+	Desc: Binary Data
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: data_size(8) 		TEcTypeKind_4Byte(4)
+		regular: data_index(12) 		TEcTypeKind_4Byte(4)
+***
+Enum:CLtQuadProjection(4)
+***
+Struct:EPtEnvParticle(208)
+		regular: classname(0) [] 			TEcTypeKind_1Byte(1)
+		regular: tagname(0) [] 			TEcTypeKind_1Byte(1)
+		regular: matrix(0) 		Struct:M3tMatrix4x3(48)
+		regular: decal_xscale(0) 		TEcTypeKind_4Byte(4)
+		regular: decal_yscale(0) 		TEcTypeKind_4Byte(4)
+		regular: flags(0) 		TEcTypeKind_2Byte(2)
+		regular: owner_type(0) 		TEcTypeKind_2Byte(2)
+		regular: owner(0) 		TEcTypeKind_4Byte(4)
+		regular: dynamic_matrix(0) 		TEcTypeKind_4Byte(4)
+		regular: particle_class(0) 		TEcTypeKind_4Byte(4)
+		regular: particle(0) 		TEcTypeKind_4Byte(4)
+		regular: particle_self_ref(0) 		TEcTypeKind_4Byte(4)
+		regular: globalprev(0) 		TEcTypeKind_4Byte(4)
+		regular: globalnext(0) 		TEcTypeKind_4Byte(4)
+		regular: hashlist(0) 		TEcTypeKind_4Byte(4)
+		regular: taglist(0) 		TEcTypeKind_4Byte(4)
+***
+Template:EPtEnvParticleArray(32)
+	Tag: PVNE
+	Desc: Env Particle Array
+	Persistent Size: 240
+	VarElem Size: 208
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numParticles(30) 		TEcTypeKind_2Byte(2)
+		vararray: particle(32) 		Struct:EPtEnvParticle(208)
+***
+Template:FXtLaser(20)
+	Tag: RLXF
+	Desc: FX Laser effect
+	Persistent Size: 20
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: flags(8) 		Enum:FXtLaser_Flags(4)
+		regular: texture(12) * M3tTextureMap
+		regular: geometry(16) * M3tGeometry
+***
+Enum:FXtLaser_Flags(4)
+***
+Enum:IMtPixelType(4)
+***
+Struct:IMtPoint2D(4)
+		regular: x(0) 		TEcTypeKind_2Byte(2)
+		regular: y(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:M3tBoundingBox(96)
+		regular: localPoints(0) [] 			Struct:M3tPoint3D(12)
+***
+Struct:M3tBoundingBox_Edge(288)
+		regular: edges(0) [] 			Struct:M3tEdge(24)
+***
+Struct:M3tBoundingBox_MinMax(24)
+		regular: minPoint(0) 		Struct:M3tPoint3D(12)
+		regular: maxPoint(0) 		Struct:M3tPoint3D(12)
+***
+Struct:M3tBoundingCircle(12)
+		regular: center(0) 		Struct:M3tPoint2D(8)
+		regular: radius(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tBoundingCylinder(20)
+		regular: circle(0) 		Struct:M3tBoundingCircle(12)
+		regular: top(0) 		TEcTypeKind_4Byte(4)
+		regular: bottom(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tBoundingHotdog(28)
+		regular: start(0) 		Struct:M3tPoint3D(12)
+		regular: end(0) 		Struct:M3tPoint3D(12)
+		regular: radius(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tBoundingSphere(16)
+		regular: center(0) 		Struct:M3tPoint3D(12)
+		regular: radius(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tBoundingVolume(372)
+		regular: worldPoints(0) [] 			Struct:M3tPoint3D(12)
+		regular: faces(0) [] 			Struct:M3tQuad(16)
+		regular: normals(0) [] 			Struct:M3tVector3D(12)
+		regular: curPlanes(0) [] 			Struct:M3tPlaneEquation(16)
+		regular: curProjections(0) [] 			TEcTypeKind_2Byte(2)
+***
+Struct:M3tColorRGB(12)
+		regular: r(0) 		TEcTypeKind_4Byte(4)
+		regular: g(0) 		TEcTypeKind_4Byte(4)
+		regular: b(0) 		TEcTypeKind_4Byte(4)
+***
+Template:M3tColorRGBArray(32)
+	Tag: ALC3
+	Desc: RGB Color Array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numColors(28) 		TEcTypeKind_4Byte(4)
+		vararray: colors(32) 		Struct:M3tColorRGB(12)
+***
+Struct:M3tEdge(24)
+		regular: a(0) 		Struct:M3tPoint3D(12)
+		regular: b(0) 		Struct:M3tPoint3D(12)
+***
+Struct:M3tEdgeIndex(8)
+		regular: indices(0) [] 			TEcTypeKind_2Byte(2)
+		regular: triA(0) 		TEcTypeKind_2Byte(2)
+		regular: triB(0) 		TEcTypeKind_2Byte(2)
+***
+Template:M3tEdgeIndexArray(32)
+	Tag: AIDE
+	Desc: Edge Index Array
+	Persistent Size: 40
+	VarElem Size: 8
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numEdges(28) 		TEcTypeKind_4Byte(4)
+		vararray: edgeIndices(32) 		Struct:M3tEdgeIndex(8)
+***
+Template:M3tGeometry(44)
+	Tag: MG3M
+	Desc: Geometry
+	Persistent Size: 44
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: geometryFlags(8) 		Enum:M3tGeometryFlags(4)
+		regular: pointArray(12) * M3tPoint3DArray
+		regular: vertexNormalArray(16) * M3tVector3DArray
+		regular: triNormalArray(20) * M3tVector3DArray
+		regular: texCoordArray(24) * M3tTextureCoordArray
+		regular: triStripArray(28) * TMtIndexArray
+		regular: triNormalIndexArray(32) * TMtIndexArray
+		regular: baseMap(36) * M3tTextureMap
+		regular: animation(40) * void
+***
+Template:M3tGeometryAnimation(32)
+	Tag: NAMG
+	Desc: Geometry Animation
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: timePerFrame(20) 		TEcTypeKind_2Byte(2)
+		regular: randTPF_low(22) 		TEcTypeKind_2Byte(2)
+		regular: randTPF_range(24) 		TEcTypeKind_2Byte(2)
+		regular: pad1(26) [] 			TEcTypeKind_1Byte(1)
+		varindex: numFrames(28) 		TEcTypeKind_4Byte(4)
+		vararray: frames(32) * M3tGeometry
+***
+Template:M3tGeometryArray(32)
+	Tag: AG3M
+	Desc: GeometryArray
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numGeometries(28) 		TEcTypeKind_4Byte(4)
+		vararray: geometries(32) * M3tGeometry
+***
+Enum:M3tGeometryFlags(4)
+***
+Struct:M3tMatrix3x3(36)
+		regular: m(0) [] 			TEcTypeKind_4Byte(4)
+***
+Struct:M3tMatrix4x3(48)
+		regular: m(0) [] 			TEcTypeKind_4Byte(4)
+***
+Struct:M3tMatrix4x4(64)
+		regular: m(0) [] 			TEcTypeKind_4Byte(4)
+***
+Struct:M3tPent(20)
+		regular: indices(0) [] 			TEcTypeKind_4Byte(4)
+***
+Struct:M3tPlaneEquation(16)
+		regular: a(0) 		TEcTypeKind_4Byte(4)
+		regular: b(0) 		TEcTypeKind_4Byte(4)
+		regular: c(0) 		TEcTypeKind_4Byte(4)
+		regular: d(0) 		TEcTypeKind_4Byte(4)
+***
+Template:M3tPlaneEquationArray(32)
+	Tag: AELP
+	Desc: Plane Equation Array
+	Persistent Size: 48
+	VarElem Size: 16
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numPlanes(28) 		TEcTypeKind_4Byte(4)
+		vararray: planes(32) 		Struct:M3tPlaneEquation(16)
+***
+Struct:M3tPoint2D(8)
+		regular: x(0) 		TEcTypeKind_4Byte(4)
+		regular: z(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tPoint3D(12)
+		regular: x(0) 		TEcTypeKind_4Byte(4)
+		regular: y(0) 		TEcTypeKind_4Byte(4)
+		regular: z(0) 		TEcTypeKind_4Byte(4)
+***
+Template:M3tPoint3DArray(64)
+	Tag: ATNP
+	Desc: 3D Point Array
+	Persistent Size: 76
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: minmax_boundingBox(20) 		Struct:M3tBoundingBox_MinMax(24)
+		regular: boundingSphere(44) 		Struct:M3tBoundingSphere(16)
+		varindex: numPoints(60) 		TEcTypeKind_4Byte(4)
+		vararray: points(64) 		Struct:M3tPoint3D(12)
+***
+Struct:M3tPoint4D(16)
+		regular: x(0) 		TEcTypeKind_4Byte(4)
+		regular: y(0) 		TEcTypeKind_4Byte(4)
+		regular: z(0) 		TEcTypeKind_4Byte(4)
+		regular: w(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tPointScreen(16)
+		regular: x(0) 		TEcTypeKind_4Byte(4)
+		regular: y(0) 		TEcTypeKind_4Byte(4)
+		regular: z(0) 		TEcTypeKind_4Byte(4)
+		regular: invW(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tQuad(16)
+		regular: indices(0) [] 			TEcTypeKind_4Byte(4)
+***
+Template:M3tQuadArray(32)
+	Tag: ADUQ
+	Desc: Quad array
+	Persistent Size: 48
+	VarElem Size: 16
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numQuads(28) 		TEcTypeKind_4Byte(4)
+		vararray: quads(32) 		Struct:M3tQuad(16)
+***
+Struct:M3tQuadSplit(48)
+		regular: vertexIndices(0) 		Struct:M3tQuad(16)
+		regular: baseUVIndices(0) 		Struct:M3tQuad(16)
+		regular: shades(0) [] 			TEcTypeKind_4Byte(4)
+***
+Struct:M3tQuaternion(16)
+		regular: x(0) 		TEcTypeKind_4Byte(4)
+		regular: y(0) 		TEcTypeKind_4Byte(4)
+		regular: z(0) 		TEcTypeKind_4Byte(4)
+		regular: w(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tRotation(16)
+		regular: axis(0) 		Struct:M3tVector3D(12)
+		regular: angle(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tSpriteArray(26)
+		regular: sprite_count(0) 		TEcTypeKind_4Byte(4)
+		regular: texture_map(0) * M3tTextureMap
+		regular: sprites(0) [] 			Struct:M3tSpriteInstance(18)
+***
+Struct:M3tSpriteInstance(18)
+		regular: position(0) 		Struct:M3tPoint3D(12)
+		regular: scale(0) 		TEcTypeKind_4Byte(4)
+		regular: alpha(0) 		TEcTypeKind_1Byte(1)
+		regular: max_alpha(0) 		TEcTypeKind_1Byte(1)
+***
+Struct:M3tTextureCoord(8)
+		regular: u(0) 		TEcTypeKind_4Byte(4)
+		regular: v(0) 		TEcTypeKind_4Byte(4)
+***
+Template:M3tTextureCoordArray(32)
+	Tag: ACXT
+	Desc: Texture Coordinate Array
+	Persistent Size: 40
+	VarElem Size: 8
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numTextureCoords(28) 		TEcTypeKind_4Byte(4)
+		vararray: textureCoords(32) 		Struct:M3tTextureCoord(8)
+***
+Template:M3tTextureMap(172)
+	Tag: PMXT
+	Desc: Texture Map
+	Persistent Size: 172
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: debugName(8) [] 			TEcTypeKind_1Byte(1)
+		regular: flags(136) 		TEcTypeKind_4Byte(4)
+		regular: width(140) 		TEcTypeKind_2Byte(2)
+		regular: height(142) 		TEcTypeKind_2Byte(2)
+		regular: texelType(144) 		Enum:IMtPixelType(4)
+		regular: animation(148) * void
+		regular: envMap(152) * M3tTextureMap
+		regular: pixels(156) 		TEcTypeKind_4Byte(4)
+		regular: pixelStorage(160) 		TEcTypeKind_4Byte(4)
+		regular: opengl_texture_name(164) 		TEcTypeKind_4Byte(4)
+		regular: opengl_dirty(168) 		TEcTypeKind_1Byte(1)
+		regular: pad1(169) [] 			TEcTypeKind_1Byte(1)
+***
+Template:M3tTextureMapAnimation(32)
+	Tag: NAXT
+	Desc: Texture Map Animation
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: timePerFrame(20) 		TEcTypeKind_2Byte(2)
+		regular: randTPF_low(22) 		TEcTypeKind_2Byte(2)
+		regular: randTPF_range(24) 		TEcTypeKind_2Byte(2)
+		regular: pad1(26) [] 			TEcTypeKind_1Byte(1)
+		varindex: numFrames(28) 		TEcTypeKind_4Byte(4)
+		vararray: maps(32) * M3tTextureMap
+***
+Template:M3tTextureMapArray(32)
+	Tag: AMXT
+	Desc: Texture map array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numMaps(28) 		TEcTypeKind_4Byte(4)
+		vararray: maps(32) * M3tTextureMap
+***
+Template:M3tTextureMap_Big(32)
+	Tag: BMXT
+	Desc: Texture Map Big
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: width(16) 		TEcTypeKind_2Byte(2)
+		regular: height(18) 		TEcTypeKind_2Byte(2)
+		regular: texelType(20) 		Enum:IMtPixelType(4)
+		regular: num_x(24) 		TEcTypeKind_2Byte(2)
+		regular: num_y(26) 		TEcTypeKind_2Byte(2)
+		varindex: num_textures(28) 		TEcTypeKind_4Byte(4)
+		vararray: textures(32) * M3tTextureMap
+***
+Template:M3tTextureMap_Proc(32)
+	Tag: CPXT
+	Desc: Texture Procedure Data
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: nextFrameTime(16) 		TEcTypeKind_4Byte(4)
+		regular: speed(20) 		TEcTypeKind_4Byte(4)
+		regular: curTexture(24) 		TEcTypeKind_4Byte(4)
+		varindex: numTextures(28) 		TEcTypeKind_4Byte(4)
+		vararray: textureIndices(32) 		TEcTypeKind_4Byte(4)
+***
+Struct:M3tTri(12)
+		regular: indices(0) [] 			TEcTypeKind_4Byte(4)
+***
+Template:M3tTriArray(32)
+	Tag: AT3M
+	Desc: Triangle array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numTris(28) 		TEcTypeKind_4Byte(4)
+		vararray: tris(32) 		Struct:M3tTri(12)
+***
+Struct:M3tVector3D(12)
+		regular: x(0) 		TEcTypeKind_4Byte(4)
+		regular: y(0) 		TEcTypeKind_4Byte(4)
+		regular: z(0) 		TEcTypeKind_4Byte(4)
+***
+Template:M3tVector3DArray(32)
+	Tag: ARCV
+	Desc: 3D Vector Array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numVectors(28) 		TEcTypeKind_4Byte(4)
+		vararray: vectors(32) 		Struct:M3tVector3D(12)
+***
+Template:MAtImpact(20)
+	Tag: tpmI
+	Desc: Impact
+	Persistent Size: 20
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: id(8) 		TEcTypeKind_2Byte(2)
+		regular: depth(10) 		TEcTypeKind_2Byte(2)
+		regular: lookup_bymaterial(12) 		TEcTypeKind_1Byte(1)
+		regular: pad0(13) [] 			TEcTypeKind_1Byte(1)
+		regular: parent(16) * void
+***
+Template:MAtMaterial(20)
+	Tag: lrtM
+	Desc: Material
+	Persistent Size: 20
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: id(8) 		TEcTypeKind_2Byte(2)
+		regular: depth(10) 		TEcTypeKind_2Byte(2)
+		regular: breakable(12) 		TEcTypeKind_1Byte(1)
+		regular: pad0(13) [] 			TEcTypeKind_1Byte(1)
+		regular: parent(16) * void
+***
+Struct:NMtSpawnPoint(16)
+		regular: location(0) 		Struct:M3tPoint3D(12)
+		regular: facing(0) 		TEcTypeKind_4Byte(4)
+***
+Template:NMtSpawnPointArray(32)
+	Tag: ASMN
+	Desc: Network Spawn Point Array
+	Persistent Size: 48
+	VarElem Size: 16
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numSpawnPoints(30) 		TEcTypeKind_2Byte(2)
+		vararray: spawnPoints(32) 		Struct:NMtSpawnPoint(16)
+***
+Template:OBJtConsoleClass(144)
+	Tag: SNOC
+	Desc: Console
+	Persistent Size: 144
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: flags(8) 		TEcTypeKind_4Byte(4)
+		regular: action_position(12) 		Struct:M3tPoint3D(12)
+		regular: action_vector(24) 		Struct:M3tVector3D(12)
+		regular: geometry_array(36) * OBJtFurnGeomArray
+		regular: screen_geometry(40) * M3tGeometry
+		regular: screen_gq_flags(44) 		TEcTypeKind_4Byte(4)
+		regular: screen_inactive(48) [] 			TEcTypeKind_1Byte(1)
+		regular: screen_active(80) [] 			TEcTypeKind_1Byte(1)
+		regular: screen_triggered(112) [] 			TEcTypeKind_1Byte(1)
+***
+Template:OBJtDoorClass(108)
+	Tag: ROOD
+	Desc: Door
+	Persistent Size: 108
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: geometry_array(8) [] * OBJtFurnGeomArray
+		regular: animation(16) * OBtAnimation
+		regular: sound_muffle_fraction(20) 		TEcTypeKind_4Byte(4)
+		regular: sound_allow(24) 		TEcTypeKind_4Byte(4)
+		regular: ai_soundtype(28) 		TEcTypeKind_4Byte(4)
+		regular: ai_soundradius(32) 		TEcTypeKind_4Byte(4)
+		regular: open_soundname(36) [] 			TEcTypeKind_1Byte(1)
+		regular: close_soundname(68) [] 			TEcTypeKind_1Byte(1)
+		regular: open_sound(100) 		TEcTypeKind_4Byte(4)
+		regular: close_sound(104) 		TEcTypeKind_4Byte(4)
+***
+Struct:OBJtFurnGeom(12)
+		regular: gq_flags(0) 		TEcTypeKind_4Byte(4)
+		regular: geometry(0) * M3tGeometry
+		regular: ls_data(0) * OBJtLSData
+***
+Template:OBJtFurnGeomArray(32)
+	Tag: AGFO
+	Desc: Object Furn Geom Array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: particle_array(24) * EPtEnvParticleArray
+		varindex: num_furn_geoms(28) 		TEcTypeKind_4Byte(4)
+		vararray: furn_geom(32) 		Struct:OBJtFurnGeom(12)
+***
+Template:OBJtLSData(40)
+	Tag: SLBO
+	Desc: Object LS Data
+	Persistent Size: 40
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: index(8) 		TEcTypeKind_4Byte(4)
+		regular: light_flags(12) 		TEcTypeKind_4Byte(4)
+		regular: filter_color(16) [] 			TEcTypeKind_4Byte(4)
+		regular: light_intensity(28) 		TEcTypeKind_4Byte(4)
+		regular: beam_angle(32) 		TEcTypeKind_4Byte(4)
+		regular: field_angle(36) 		TEcTypeKind_4Byte(4)
+***
+Template:OBJtTriggerClass(116)
+	Tag: GIRT
+	Desc: Trigger
+	Persistent Size: 116
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: color(8) 		TEcTypeKind_4Byte(4)
+		regular: time_on(12) 		TEcTypeKind_2Byte(2)
+		regular: time_off(14) 		TEcTypeKind_2Byte(2)
+		regular: start_offset(16) 		TEcTypeKind_4Byte(4)
+		regular: anim_scale(20) 		TEcTypeKind_4Byte(4)
+		regular: base_geometry(24) * M3tGeometry
+		regular: base_ls_data(28) * OBJtLSData
+		regular: base_gq_flags(32) 		TEcTypeKind_4Byte(4)
+		regular: emitter(36) * OBJtTriggerEmitterClass
+		regular: animation(40) * OBtAnimation
+		regular: active_soundname(44) [] 			TEcTypeKind_1Byte(1)
+		regular: trigger_soundname(76) [] 			TEcTypeKind_1Byte(1)
+		regular: active_sound(108) 		TEcTypeKind_4Byte(4)
+		regular: trigger_sound(112) 		TEcTypeKind_4Byte(4)
+***
+Template:OBJtTriggerEmitterClass(40)
+	Tag: EGRT
+	Desc: Trigger Emitter
+	Persistent Size: 40
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: emit_position(8) 		Struct:M3tPoint3D(12)
+		regular: emit_vector(20) 		Struct:M3tVector3D(12)
+		regular: geometry(32) * M3tGeometry
+		regular: gq_flags(36) 		TEcTypeKind_4Byte(4)
+***
+Template:OBJtTurretClass(1608)
+	Tag: RRUT
+	Desc: Turret
+	Persistent Size: 1608
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: name(8) [] 			TEcTypeKind_1Byte(1)
+		regular: base_name(40) [] 			TEcTypeKind_1Byte(1)
+		regular: flags(72) 		TEcTypeKind_2Byte(2)
+		regular: freeTime(74) 		TEcTypeKind_2Byte(2)
+		regular: reloadTime(76) 		TEcTypeKind_2Byte(2)
+		regular: barrelCount(78) 		TEcTypeKind_2Byte(2)
+		regular: recoilAnimType(80) 		TEcTypeKind_2Byte(2)
+		regular: reloadAnimType(82) 		TEcTypeKind_2Byte(2)
+		regular: max_ammo(84) 		TEcTypeKind_2Byte(2)
+		regular: attachment_count(86) 		TEcTypeKind_2Byte(2)
+		regular: shooter_count(88) 		TEcTypeKind_2Byte(2)
+		regular: pad0(90) [] 			TEcTypeKind_1Byte(1)
+		regular: aimingSpeed(92) 		TEcTypeKind_4Byte(4)
+		regular: base_geometry(96) * M3tGeometry
+		regular: base_ls_data(100) * OBJtLSData
+		regular: base_gq_flags(104) 		TEcTypeKind_4Byte(4)
+		regular: turret_geometry(108) * M3tGeometry
+		regular: turret_gq_flags(112) 		TEcTypeKind_4Byte(4)
+		regular: barrel_geometry(116) * M3tGeometry
+		regular: barrel_gq_flags(120) 		TEcTypeKind_4Byte(4)
+		regular: turret_position(124) 		Struct:M3tVector3D(12)
+		regular: barrel_position(136) 		Struct:M3tVector3D(12)
+		regular: attachment(148) [] 			Struct:OBJtTurretParticleAttachment(76)
+		regular: ai_params(1364) 		Struct:AI2tWeaponParameters(128)
+		regular: targeting_params(1492) 		Struct:AI2tTargetingParameters(28)
+		regular: shooting_skill(1520) 		Struct:AI2tShootingSkill(24)
+		regular: timeout(1544) 		TEcTypeKind_4Byte(4)
+		regular: min_vert_angle(1548) 		TEcTypeKind_4Byte(4)
+		regular: max_vert_angle(1552) 		TEcTypeKind_4Byte(4)
+		regular: min_horiz_angle(1556) 		TEcTypeKind_4Byte(4)
+		regular: max_horiz_angle(1560) 		TEcTypeKind_4Byte(4)
+		regular: max_vert_speed(1564) 		TEcTypeKind_4Byte(4)
+		regular: max_horiz_speed(1568) 		TEcTypeKind_4Byte(4)
+		regular: active_soundname(1572) [] 			TEcTypeKind_1Byte(1)
+		regular: active_sound(1604) 		TEcTypeKind_4Byte(4)
+***
+Struct:OBJtTurretParticleAttachment(76)
+		regular: particle_class_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: particle_class(0) 		TEcTypeKind_4Byte(4)
+		regular: chamber_time(0) 		TEcTypeKind_2Byte(2)
+		regular: shooter_index(0) 		TEcTypeKind_2Byte(2)
+		regular: matrix(0) 		Struct:M3tMatrix4x3(48)
+		regular: pad0(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:OBtAnimation(128)
+	Tag: NABO
+	Desc: Object animation
+	Persistent Size: 160
+	VarElem Size: 32
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: animFlags(20) 		TEcTypeKind_4Byte(4)
+		regular: startMatrix(24) 		Struct:M3tMatrix4x3(48)
+		regular: scale(72) 		Struct:M3tMatrix4x3(48)
+		regular: ticksPerFrame(120) 		TEcTypeKind_2Byte(2)
+		regular: numFrames(122) 		TEcTypeKind_2Byte(2)
+		regular: doorOpenFrames(124) 		TEcTypeKind_2Byte(2)
+		varindex: numKeyFrames(126) 		TEcTypeKind_2Byte(2)
+		vararray: keyFrames(128) 		Struct:OBtAnimationKeyFrame(32)
+***
+Struct:OBtAnimationKeyFrame(32)
+		regular: quat(0) 		Struct:M3tQuaternion(16)
+		regular: translation(0) 		Struct:M3tPoint3D(12)
+		regular: frame(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:OBtDoorClass(24)
+		regular: id(0) 		TEcTypeKind_2Byte(2)
+		regular: flags(0) 		TEcTypeKind_2Byte(2)
+		regular: openCloseAnim(0) * OBtAnimation
+		regular: openKey(0) 		TEcTypeKind_2Byte(2)
+		regular: closeKey(0) 		TEcTypeKind_2Byte(2)
+		regular: activationRadiusSquared(0) 		TEcTypeKind_4Byte(4)
+		regular: objectID(0) 		TEcTypeKind_2Byte(2)
+		regular: linkID(0) 		TEcTypeKind_2Byte(2)
+		regular: invisibility(0) 		TEcTypeKind_4Byte(4)
+***
+Template:OBtDoorClassArray(32)
+	Tag: CDBO
+	Desc: Door class array
+	Persistent Size: 56
+	VarElem Size: 24
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numDoors(30) 		TEcTypeKind_2Byte(2)
+		vararray: doors(32) 		Struct:OBtDoorClass(24)
+***
+Struct:OBtObjectSetup(240)
+		regular: geometry_array(0) * M3tGeometryArray
+		regular: animation(0) * OBtAnimation
+		regular: particleArray(0) * EPtEnvParticleArray
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: doorGhostIndex(0) 		TEcTypeKind_4Byte(4)
+		regular: doorScriptID(0) 		TEcTypeKind_4Byte(4)
+		regular: physicsLevel(0) 		TEcTypeKind_4Byte(4)
+		regular: scriptID(0) 		TEcTypeKind_4Byte(4)
+		regular: position(0) 		Struct:M3tPoint3D(12)
+		regular: orientation(0) 		Struct:M3tQuaternion(16)
+		regular: scale(0) 		TEcTypeKind_4Byte(4)
+		regular: debugOrigMatrix(0) 		Struct:M3tMatrix4x3(48)
+		regular: objName(0) [] 			TEcTypeKind_1Byte(1)
+		regular: fileName(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:OBtObjectSetupArray(32)
+	Tag: AOBO
+	Desc: Starting Object Array
+	Persistent Size: 272
+	VarElem Size: 240
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numObjects(30) 		TEcTypeKind_2Byte(2)
+		vararray: objects(32) 		Struct:OBtObjectSetup(240)
+***
+Struct:ONtActionMarker(20)
+		regular: object(0) 		TEcTypeKind_4Byte(4)
+		regular: position(0) 		Struct:M3tPoint3D(12)
+		regular: direction(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:ONtActionMarkerArray(644)
+		regular: num_markers(0) 		TEcTypeKind_4Byte(4)
+		regular: markers(0) [] 			Struct:ONtActionMarker(20)
+***
+Struct:ONtAirConstants(32)
+		regular: fallGravity(0) 		TEcTypeKind_4Byte(4)
+		regular: jumpGravity(0) 		TEcTypeKind_4Byte(4)
+		regular: jumpAmount(0) 		TEcTypeKind_4Byte(4)
+		regular: maxVelocity(0) 		TEcTypeKind_4Byte(4)
+		regular: jumpAccelAmount(0) 		TEcTypeKind_4Byte(4)
+		regular: framesFallGravity(0) 		TEcTypeKind_2Byte(2)
+		regular: numJumpAccelFrames(0) 		TEcTypeKind_2Byte(2)
+		regular: damage_start(0) 		TEcTypeKind_4Byte(4)
+		regular: damage_end(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:ONtAutoPrompt(68)
+		regular: event_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: start_level(0) 		TEcTypeKind_2Byte(2)
+		regular: end_level(0) 		TEcTypeKind_2Byte(2)
+		regular: message_name(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:ONtAutofreezeConstants(8)
+		regular: distance_xz(0) 		TEcTypeKind_4Byte(4)
+		regular: distance_y(0) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtBodyPartImpacts(236)
+	Tag: IPBC
+	Desc: Character Body Part Impacts
+	Persistent Size: 236
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: hit_impacts(8) [] * MAtImpact
+		regular: blocked_impacts(84) [] * MAtImpact
+		regular: killed_impacts(160) [] * MAtImpact
+***
+Template:ONtBodyPartMaterials(84)
+	Tag: MPBC
+	Desc: Character Body Part Material
+	Persistent Size: 84
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: materials(8) [] * MAtMaterial
+***
+Struct:ONtCharacterAnimationImpact(130)
+		regular: impact_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: impact_type(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:ONtCharacterAnimationImpacts(1972)
+		regular: indices_found(0) 		TEcTypeKind_1Byte(1)
+		regular: pad(0) 		TEcTypeKind_1Byte(1)
+		regular: modifier_type(0) 		TEcTypeKind_2Byte(2)
+		regular: modifier_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: impact(0) [] 			Struct:ONtCharacterAnimationImpact(130)
+		regular: pad1(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:ONtCharacterAttackImpact(164)
+		regular: name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: impact_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: modifier_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: impact_type(0) 		TEcTypeKind_2Byte(2)
+		regular: modifier_type(0) 		TEcTypeKind_2Byte(2)
+***
+Template:ONtCharacterClass(3224)
+	Tag: CCNO
+	Desc: Oni Character Class
+	Persistent Size: 3224
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: airConstants(8) 		Struct:ONtAirConstants(32)
+		regular: shadowConstants(40) 		Struct:ONtShadowConstants(28)
+		regular: jumpConstants(68) 		Struct:ONtJumpConstants(8)
+		regular: coverConstants(76) 		Struct:ONtCoverConstants(16)
+		regular: autofreezeConstants(92) 		Struct:ONtAutofreezeConstants(8)
+		regular: inventoryConstants(100) 		Struct:ONtInventoryConstants(4)
+		regular: lodConstants(104) 		Struct:ONtLODConstants(20)
+		regular: painConstants(124) 		Struct:ONtPainConstants(172)
+		regular: ai2_behavior(296) 		Struct:AI2tBehavior(724)
+		regular: vision(1020) 		Struct:ONtVisionConstants(28)
+		regular: memory(1048) 		Struct:ONtMemoryConstants(24)
+		regular: hearing(1072) 		Struct:ONtHearingConstants(4)
+		regular: variant(1076) * ONtCharacterVariant
+		regular: particles(1080) * ONtCharacterParticleArray
+		regular: impacts(1084) * ONtCharacterImpactArray
+		regular: anim_impacts(1088) 		Struct:ONtCharacterAnimationImpacts(1972)
+		regular: death_effect(3060) [] 			TEcTypeKind_1Byte(1)
+		regular: death_particleclass(3124) 		TEcTypeKind_4Byte(4)
+		regular: body_surface(3128) 		TEcTypeKind_4Byte(4)
+		regular: body(3132) * TRtBodySet
+		regular: textures(3136) * TRtBodyTextures
+		regular: bodyPartMaterials(3140) * ONtBodyPartMaterials
+		regular: bodyPartImpacts(3144) * ONtBodyPartImpacts
+		regular: fightModeDuration(3148) 		TEcTypeKind_4Byte(4)
+		regular: idleDelay(3152) 		TEcTypeKind_4Byte(4)
+		regular: idleRestartDelay(3156) 		TEcTypeKind_4Byte(4)
+		regular: class_max_hit_points(3160) 		TEcTypeKind_4Byte(4)
+		regular: feetBits(3164) 		TEcTypeKind_4Byte(4)
+		regular: scaleLow(3168) 		TEcTypeKind_4Byte(4)
+		regular: scaleHigh(3172) 		TEcTypeKind_4Byte(4)
+		regular: damageResistance(3176) [] 			TEcTypeKind_4Byte(4)
+		regular: bossShieldProtectAmount(3204) 		TEcTypeKind_4Byte(4)
+		regular: animations(3208) * TRtAnimationCollection
+		regular: aimingScreens(3212) * TRtScreenCollection
+		regular: shottime(3216) 		TEcTypeKind_2Byte(2)
+		regular: death_deletedelay(3218) 		TEcTypeKind_2Byte(2)
+		regular: leftHanded(3220) 		TEcTypeKind_1Byte(1)
+		regular: superHypo(3221) 		TEcTypeKind_1Byte(1)
+		regular: superShield(3222) 		TEcTypeKind_1Byte(1)
+		regular: knockdownResistant(3223) 		TEcTypeKind_1Byte(1)
+***
+Template:ONtCharacterImpactArray(32)
+	Tag: AINO
+	Desc: Oni Character Impact Array
+	Persistent Size: 196
+	VarElem Size: 164
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: indices_found(24) 		TEcTypeKind_1Byte(1)
+		regular: pad2(25) [] 			TEcTypeKind_1Byte(1)
+		varindex: numImpacts(28) 		TEcTypeKind_4Byte(4)
+		vararray: impact(32) 		Struct:ONtCharacterAttackImpact(164)
+***
+Struct:ONtCharacterParticle(88)
+		regular: name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: particle_classname(0) [] 			TEcTypeKind_1Byte(1)
+		regular: override_partindex(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+		regular: particle_class(0) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtCharacterParticleArray(32)
+	Tag: PCNO
+	Desc: Oni Character Particle Array
+	Persistent Size: 120
+	VarElem Size: 88
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: classes_found(24) 		TEcTypeKind_1Byte(1)
+		regular: pad2(25) [] 			TEcTypeKind_1Byte(1)
+		varindex: numParticles(28) 		TEcTypeKind_4Byte(4)
+		vararray: particle(32) 		Struct:ONtCharacterParticle(88)
+***
+Template:ONtCharacterVariant(76)
+	Tag: VCNO
+	Desc: Oni Character Variant
+	Persistent Size: 76
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: parent(8) * void
+		regular: name(12) [] 			TEcTypeKind_1Byte(1)
+		regular: upgrade_name(44) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:ONtCorpse(1100)
+		regular: corpse_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: node_list(0) [] 			TEcTypeKind_4Byte(4)
+		regular: corpse_data(0) 		Struct:ONtCorpse_Data(940)
+***
+Template:ONtCorpseArray(32)
+	Tag: ASRC
+	Desc: Corpse Array
+	Persistent Size: 1132
+	VarElem Size: 1100
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: static_corpses(20) 		TEcTypeKind_4Byte(4)
+		regular: next(24) 		TEcTypeKind_4Byte(4)
+		varindex: max_corpses(28) 		TEcTypeKind_4Byte(4)
+		vararray: corpses(32) 		Struct:ONtCorpse(1100)
+***
+Struct:ONtCorpse_Data(940)
+		regular: characterClass(0) * ONtCharacterClass
+		regular: matricies(0) [] 			Struct:M3tMatrix4x3(48)
+		regular: corpse_bbox(0) 		Struct:M3tBoundingBox_MinMax(24)
+***
+Struct:ONtCoverConstants(16)
+		regular: rayIncrement(0) 		TEcTypeKind_4Byte(4)
+		regular: rayMax(0) 		TEcTypeKind_4Byte(4)
+		regular: rayAngle(0) 		TEcTypeKind_4Byte(4)
+		regular: rayAngleMax(0) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtDiaryPage(68)
+	Tag: egPD
+	Desc: Diary Page
+	Persistent Size: 68
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: level_number(8) 		TEcTypeKind_2Byte(2)
+		regular: page_number(10) 		TEcTypeKind_2Byte(2)
+		regular: has_new_move(12) 		TEcTypeKind_1Byte(1)
+		regular: pad(13) [] 			TEcTypeKind_1Byte(1)
+		regular: keys(16) [] 			Enum:ONtKey(4)
+		regular: page(64) * ONtIGUI_Page
+***
+Template:ONtFilm(64)
+	Tag: MLIF
+	Desc: Film
+	Persistent Size: 88
+	VarElem Size: 24
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: initialLocation(8) 		Struct:M3tPoint3D(12)
+		regular: initialFacing(20) 		TEcTypeKind_4Byte(4)
+		regular: initialDesiredFacing(24) 		TEcTypeKind_4Byte(4)
+		regular: initialAimingLR(28) 		TEcTypeKind_4Byte(4)
+		regular: initialAimingUD(32) 		TEcTypeKind_4Byte(4)
+		regular: length(36) 		TEcTypeKind_4Byte(4)
+		regular: special_anim(40) [] * TRtAnimation
+		regular: pad(48) [] 			TEcTypeKind_1Byte(1)
+		varindex: numKeys(60) 		TEcTypeKind_4Byte(4)
+		vararray: keys(64) 		Struct:ONtFilmKey(24)
+***
+Struct:ONtFilmKey(24)
+		regular: turnUD(0) 		TEcTypeKind_4Byte(4)
+		regular: turnLR(0) 		TEcTypeKind_4Byte(4)
+		regular: current(0) 		TEcTypeKind_8Byte(8)
+		regular: time(0) 		TEcTypeKind_4Byte(4)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:ONtFlag(68)
+		regular: matrix(0) 		Struct:M3tMatrix4x3(48)
+		regular: location(0) 		Struct:M3tPoint3D(12)
+		regular: rotation(0) 		TEcTypeKind_4Byte(4)
+		regular: idNumber(0) 		TEcTypeKind_2Byte(2)
+		regular: deleted(0) 		TEcTypeKind_1Byte(1)
+		regular: maxFlag(0) 		TEcTypeKind_1Byte(1)
+***
+Template:ONtFlagArray(32)
+	Tag: AFNO
+	Desc: Imported Flag Node Array
+	Persistent Size: 100
+	VarElem Size: 68
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: curNumFlags(28) 		TEcTypeKind_2Byte(2)
+		varindex: maxFlags(30) 		TEcTypeKind_2Byte(2)
+		vararray: flags(32) 		Struct:ONtFlag(68)
+***
+Template:ONtGameSettings(3908)
+	Tag: SGNO
+	Desc: Oni Game Settings
+	Persistent Size: 3908
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: boosted_health(8) 		TEcTypeKind_4Byte(4)
+		regular: hypo_amount(12) 		TEcTypeKind_4Byte(4)
+		regular: hypo_boost_amount(16) 		TEcTypeKind_4Byte(4)
+		regular: overhypo_base_damage(20) 		TEcTypeKind_4Byte(4)
+		regular: overhypo_max_damage(24) 		TEcTypeKind_4Byte(4)
+		regular: healthcolor_numpoints(28) 		TEcTypeKind_4Byte(4)
+		regular: healthcolor_values(32) [] 			TEcTypeKind_4Byte(4)
+		regular: healthcolor_colors(96) [] 			TEcTypeKind_4Byte(4)
+		regular: powerup_geom(160) [] 			TEcTypeKind_1Byte(1)
+		regular: powerup_glow(1056) [] 			TEcTypeKind_1Byte(1)
+		regular: powerup_glowsize(1952) [] 			TEcTypeKind_4Byte(4)
+		regular: event_soundname(2008) [] 			TEcTypeKind_1Byte(1)
+		regular: condition_soundname(2584) [] 			TEcTypeKind_1Byte(1)
+		regular: notice_multipliers(2744) [] 			TEcTypeKind_4Byte(4)
+		regular: blocking_multipliers(2756) [] 			TEcTypeKind_4Byte(4)
+		regular: dodge_multipliers(2768) [] 			TEcTypeKind_4Byte(4)
+		regular: inaccuracy_multipliers(2780) [] 			TEcTypeKind_4Byte(4)
+		regular: enemy_hp_multipliers(2792) [] 			TEcTypeKind_4Byte(4)
+		regular: player_hp_multipliers(2804) [] 			TEcTypeKind_4Byte(4)
+		regular: num_autoprompts(2816) 		TEcTypeKind_4Byte(4)
+		regular: autoprompts(2820) [] 			Struct:ONtAutoPrompt(68)
+***
+Struct:ONtHearingConstants(4)
+		regular: acuity(0) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtHelpPage(16)
+	Tag: egPH
+	Desc: Help Page
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: page_number(10) 		TEcTypeKind_2Byte(2)
+		regular: page(12) * ONtIGUI_Page
+***
+Struct:ONtIGUI_FontInfo(16)
+		regular: font_family(0) * TStFontFamily
+		regular: font_style(0) 		Enum:TStFontStyle(4)
+		regular: font_shade(0) 		TEcTypeKind_4Byte(4)
+		regular: font_size(0) 		TEcTypeKind_2Byte(2)
+		regular: flags(0) 		TEcTypeKind_2Byte(2)
+***
+Template:ONtIGUI_HUDHelp(64)
+	Tag: HHGI
+	Desc: IGUI HUD Help
+	Persistent Size: 132
+	VarElem Size: 68
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: left_texture(36) * M3tTextureMap
+		regular: right_texture(40) * M3tTextureMap
+		regular: left_offset(44) 		Struct:IMtPoint2D(4)
+		regular: right_offset(48) 		Struct:IMtPoint2D(4)
+		regular: num_left_items(52) 		TEcTypeKind_4Byte(4)
+		regular: num_right_items(56) 		TEcTypeKind_4Byte(4)
+		varindex: num_text_items(60) 		TEcTypeKind_4Byte(4)
+		vararray: text_items(64) 		Struct:ONtIGUI_HUDTextItem(68)
+***
+Struct:ONtIGUI_HUDTextItem(68)
+		regular: text(0) [] 			TEcTypeKind_1Byte(1)
+		regular: offset(0) 		Struct:IMtPoint2D(4)
+***
+Template:ONtIGUI_Page(36)
+	Tag: GPGI
+	Desc: IGUI Page
+	Persistent Size: 36
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: font_info(8) 		Struct:ONtIGUI_FontInfo(16)
+		regular: pict(24) * void
+		regular: text(28) * ONtIGUI_StringArray
+		regular: hint(32) * ONtIGUI_StringArray
+***
+Template:ONtIGUI_PageArray(32)
+	Tag: APGI
+	Desc: IGUI Page Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: num_pages(28) 		TEcTypeKind_4Byte(4)
+		vararray: pages(32) * ONtIGUI_Page
+***
+Template:ONtIGUI_String(408)
+	Tag: tSGI
+	Desc: IGUI String
+	Persistent Size: 408
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: font_info(8) 		Struct:ONtIGUI_FontInfo(16)
+		regular: string(24) [] 			TEcTypeKind_1Byte(1)
+***
+Template:ONtIGUI_StringArray(32)
+	Tag: ASGI
+	Desc: IGUI String Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numStrings(28) 		TEcTypeKind_4Byte(4)
+		vararray: string(32) * ONtIGUI_String
+***
+Struct:ONtImagePlacement(12)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+		regular: visible(0) 		TEcTypeKind_1Byte(1)
+		regular: dest(0) 		Struct:IMtPoint2D(4)
+		regular: image(0) * M3tTextureMap
+***
+Struct:ONtInventoryConstants(4)
+		regular: hypoTime(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:ONtItemPage(16)
+	Tag: egPI
+	Desc: Item Page
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: powerup_type(8) 		Enum:WPtPowerupType(4)
+		regular: page(12) * ONtIGUI_Page
+***
+Struct:ONtJumpConstants(8)
+		regular: jumpDistance(0) 		TEcTypeKind_4Byte(4)
+		regular: jumpHeight(0) 		TEcTypeKind_1Byte(1)
+		regular: jumpDistanceSquares(0) 		TEcTypeKind_1Byte(1)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+***
+Enum:ONtKey(4)
+***
+Template:ONtKeyIcons(48)
+	Tag: IyeK
+	Desc: Key Icons
+	Persistent Size: 48
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: punch(8) * M3tTextureMap
+		regular: kick(12) * M3tTextureMap
+		regular: forward(16) * M3tTextureMap
+		regular: backward(20) * M3tTextureMap
+		regular: left(24) * M3tTextureMap
+		regular: right(28) * M3tTextureMap
+		regular: crouch(32) * M3tTextureMap
+		regular: jump(36) * M3tTextureMap
+		regular: hold(40) * M3tTextureMap
+		regular: plus(44) * M3tTextureMap
+***
+Struct:ONtLODConstants(20)
+		regular: distance_squared(0) [] 			TEcTypeKind_4Byte(4)
+***
+Template:ONtLevel(772)
+	Tag: VLNO
+	Desc: Oni Game Level
+	Persistent Size: 772
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: name(8) [] 			TEcTypeKind_1Byte(1)
+		regular: environment(72) * AKtEnvironment
+		regular: objectSetupArray(76) * OBtObjectSetupArray
+		regular: markerArray(80) * ONtMarkerArray
+		regular: flagArray(84) * ONtFlagArray
+		regular: triggerArray(88) * ONtTriggerArray
+		regular: sky_class(92) * ONtSkyClass
+		regular: sky_height(96) 		TEcTypeKind_4Byte(4)
+		regular: characterSetupArray(100) * AItCharacterSetupArray
+		regular: scriptTriggerArray(104) * AItScriptTriggerClassArray
+		regular: spawnArray(108) * ONtSpawnArray
+		regular: doorArray(112) * OBtDoorClassArray
+		regular: object_gunk_array(116) * ONtObjectGunkArray
+		regular: envParticleArray(120) * EPtEnvParticleArray
+		regular: actionMarkerArray(124) 		Struct:ONtActionMarkerArray(644)
+		regular: corpseArray(768) * ONtCorpseArray
+***
+Template:ONtLevel_Descriptor(76)
+	Tag: DLNO
+	Desc: Oni Game Level Descriptor
+	Persistent Size: 76
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: level_number(8) 		TEcTypeKind_2Byte(2)
+		regular: next_level_number(10) 		TEcTypeKind_2Byte(2)
+		regular: level_name(12) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:ONtMarker(88)
+		regular: name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: position(0) 		Struct:M3tPoint3D(12)
+		regular: direction(0) 		Struct:M3tVector3D(12)
+***
+Template:ONtMarkerArray(32)
+	Tag: AMNO
+	Desc: Imported Marker Node Array
+	Persistent Size: 120
+	VarElem Size: 88
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numMarkers(30) 		TEcTypeKind_2Byte(2)
+		vararray: markers(32) 		Struct:ONtMarker(88)
+***
+Struct:ONtMemoryConstants(24)
+		regular: definite_to_strong(0) 		TEcTypeKind_4Byte(4)
+		regular: strong_to_weak(0) 		TEcTypeKind_4Byte(4)
+		regular: weak_to_forgotten(0) 		TEcTypeKind_4Byte(4)
+		regular: high_to_med(0) 		TEcTypeKind_4Byte(4)
+		regular: med_to_low(0) 		TEcTypeKind_4Byte(4)
+		regular: low_to_lull(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:ONtObjectGunk(8)
+		regular: object_tag(0) 		TEcTypeKind_4Byte(4)
+		regular: gq_array(0) * TMtIndexArray
+***
+Template:ONtObjectGunkArray(32)
+	Tag: AONO
+	Desc: Object Gunk Array
+	Persistent Size: 40
+	VarElem Size: 8
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: num_objects(28) 		TEcTypeKind_4Byte(4)
+		vararray: objects(32) 		Struct:ONtObjectGunk(8)
+***
+Template:ONtObjectivePage(16)
+	Tag: egPO
+	Desc: Objective Page
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: level_number(10) 		TEcTypeKind_2Byte(2)
+		regular: objectives(12) * ONtIGUI_PageArray
+***
+Struct:ONtPainConstants(172)
+		regular: hurt_base_percentage(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_max_percentage(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_percentage_threshold(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_timer(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_min_timer(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_max_light(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_max_medium(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_death_chance(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_volume_threshold(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_medium_threshold(0) 		TEcTypeKind_2Byte(2)
+		regular: hurt_heavy_threshold(0) 		TEcTypeKind_2Byte(2)
+		regular: sounds_found(0) 		TEcTypeKind_1Byte(1)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+		regular: hurt_min_volume(0) 		TEcTypeKind_4Byte(4)
+		regular: hurt_light_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: hurt_medium_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: hurt_heavy_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: death_sound_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: hurt_light(0) 		TEcTypeKind_4Byte(4)
+		regular: hurt_medium(0) 		TEcTypeKind_4Byte(4)
+		regular: hurt_heavy(0) 		TEcTypeKind_4Byte(4)
+		regular: death_sound(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:ONtShadowConstants(28)
+		regular: shadow_texture(0) * M3tTextureMap
+		regular: height_max(0) 		TEcTypeKind_4Byte(4)
+		regular: height_fade(0) 		TEcTypeKind_4Byte(4)
+		regular: size_max(0) 		TEcTypeKind_4Byte(4)
+		regular: size_fade(0) 		TEcTypeKind_4Byte(4)
+		regular: size_min(0) 		TEcTypeKind_4Byte(4)
+		regular: alpha_max(0) 		TEcTypeKind_2Byte(2)
+		regular: alpha_fade(0) 		TEcTypeKind_2Byte(2)
+***
+Template:ONtSkyClass(244)
+	Tag: KSNO
+	Desc: Oni Sky class
+	Persistent Size: 244
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: skybox(8) [] * M3tTextureMap
+		regular: planet_tex(32) [] * M3tTextureMap
+		regular: lens_flare(64) * M3tTextureMap
+		regular: star_textures(68) [] * M3tTextureMap
+		regular: num_planets(88) 		TEcTypeKind_4Byte(4)
+		regular: planet_with_lensflare(92) 		TEcTypeKind_4Byte(4)
+		regular: planet_xsize(96) [] 			TEcTypeKind_4Byte(4)
+		regular: planet_ysize(128) [] 			TEcTypeKind_4Byte(4)
+		regular: planet_azimuth(160) [] 			TEcTypeKind_4Byte(4)
+		regular: planet_bearing(192) [] 			TEcTypeKind_4Byte(4)
+		regular: lensflare_scale(224) 		TEcTypeKind_4Byte(4)
+		regular: lensflare_alpha(228) 		TEcTypeKind_4Byte(4)
+		regular: star_count(232) 		TEcTypeKind_4Byte(4)
+		regular: star_seed(236) 		TEcTypeKind_4Byte(4)
+		regular: star_texture_count(240) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtSpawnArray(32)
+	Tag: ASNO
+	Desc: Imported Spawn Array
+	Persistent Size: 34
+	VarElem Size: 2
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numSpawnFlagIDs(30) 		TEcTypeKind_2Byte(2)
+		vararray: spawnFlagIDs(32) 		TEcTypeKind_2Byte(2)
+***
+Template:ONtTextConsole(12)
+	Tag: CtxT
+	Desc: Text Console
+	Persistent Size: 12
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: console_data(8) * ONtIGUI_PageArray
+***
+Struct:ONtTrigger(416)
+		regular: volume(0) 		Struct:M3tBoundingVolume(372)
+		regular: location(0) 		Struct:M3tPoint3D(12)
+		regular: scale(0) 		Struct:M3tPoint3D(12)
+		regular: orientation(0) 		Struct:M3tQuaternion(16)
+		regular: idNumber(0) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtTriggerArray(32)
+	Tag: ATNO
+	Desc: Trigger Array
+	Persistent Size: 448
+	VarElem Size: 416
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: curNumTriggers(24) 		TEcTypeKind_4Byte(4)
+		varindex: maxTriggers(28) 		TEcTypeKind_4Byte(4)
+		vararray: triggers(32) 		Struct:ONtTrigger(416)
+***
+Template:ONtVariantList(32)
+	Tag: LVNO
+	Desc: Oni Variant List
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numVariants(28) 		TEcTypeKind_4Byte(4)
+		vararray: variant(32) * ONtCharacterVariant
+***
+Struct:ONtVisionConstants(28)
+		regular: central_distance(0) 		TEcTypeKind_4Byte(4)
+		regular: periph_distance(0) 		TEcTypeKind_4Byte(4)
+		regular: vertical_range(0) 		TEcTypeKind_4Byte(4)
+		regular: central_range(0) 		TEcTypeKind_4Byte(4)
+		regular: central_max(0) 		TEcTypeKind_4Byte(4)
+		regular: periph_range(0) 		TEcTypeKind_4Byte(4)
+		regular: periph_max(0) 		TEcTypeKind_4Byte(4)
+***
+Template:ONtWeaponPage(16)
+	Tag: egPW
+	Desc: Weapon Page
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: weaponClass(8) * WPtWeaponClass
+		regular: page(12) * ONtIGUI_Page
+***
+Template:OStBinaryData(16)
+	Tag: DBSO
+	Desc: Oni Sound Binary Data
+	Persistent Size: 16
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: data_size(8) 		TEcTypeKind_4Byte(4)
+		regular: data_index(12) 		TEcTypeKind_4Byte(4)
+***
+Struct:PHtDebugInfo(10)
+		regular: x(0) 		TEcTypeKind_2Byte(2)
+		regular: y(0) 		TEcTypeKind_2Byte(2)
+		regular: weight(0) 		TEcTypeKind_1Byte(1)
+		regular: event(0) 		TEcTypeKind_1Byte(1)
+		regular: gq_index(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:PHtDynamicSquare(1)
+		regular: obstruction(0) 		TEcTypeKind_1Byte(1)
+***
+Struct:PHtRoomData(64)
+		regular: gridX(0) 		TEcTypeKind_4Byte(4)
+		regular: gridY(0) 		TEcTypeKind_4Byte(4)
+		regular: compressed_grid(0) 		TEcTypeKind_4Byte(4)
+		regular: compressed_grid_size(0) 		TEcTypeKind_4Byte(4)
+		regular: squareSize(0) 		TEcTypeKind_4Byte(4)
+		regular: origin(0) 		Struct:M3tPoint3D(12)
+		regular: antiOrigin(0) 		Struct:M3tPoint3D(12)
+		regular: gox(0) 		TEcTypeKind_2Byte(2)
+		regular: goy(0) 		TEcTypeKind_2Byte(2)
+		regular: parent(0) 		TEcTypeKind_4Byte(4)
+		regular: debug_render_time(0) 		TEcTypeKind_4Byte(4)
+		regular: debug_info_count(0) 		TEcTypeKind_4Byte(4)
+		regular: debug_info(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:PHtSquare(1)
+		regular: weight(0) 		TEcTypeKind_1Byte(1)
+***
+Template:PStPartSpec(84)
+	Tag: cpSP
+	Desc: Part Specification
+	Persistent Size: 84
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: part_matrix_tl(8) [] 			Struct:IMtPoint2D(4)
+		regular: part_matrix_br(44) [] 			Struct:IMtPoint2D(4)
+		regular: texture(80) * void
+***
+Struct:PStPartSpecDesc(8)
+		regular: partspec_type(0) 		TEcTypeKind_4Byte(4)
+		regular: partspec(0) * void
+***
+Template:PStPartSpecList(32)
+	Tag: LpSP
+	Desc: Part Specification List
+	Persistent Size: 40
+	VarElem Size: 8
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: num_partspec_descs(28) 		TEcTypeKind_4Byte(4)
+		vararray: partspec_descs(32) 		Struct:PStPartSpecDesc(8)
+***
+Template:PStPastSpecUI(184)
+	Tag: IUSP
+	Desc: Part Specifications UI
+	Persistent Size: 184
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: background(8) * PStPartSpec
+		regular: border(12) * PStPartSpec
+		regular: title(16) * PStPartSpec
+		regular: grow(20) * PStPartSpec
+		regular: close_idle(24) * PStPartSpec
+		regular: close_pressed(28) * PStPartSpec
+		regular: zoom_idle(32) * PStPartSpec
+		regular: zoom_pressed(36) * PStPartSpec
+		regular: flatten_idle(40) * PStPartSpec
+		regular: flatten_pressed(44) * PStPartSpec
+		regular: text_caret(48) * PStPartSpec
+		regular: outline(52) * PStPartSpec
+		regular: button_off(56) * PStPartSpec
+		regular: default_button(60) * PStPartSpec
+		regular: button_on(64) * PStPartSpec
+		regular: checkbox_on(68) * PStPartSpec
+		regular: checkbox_off(72) * PStPartSpec
+		regular: editfield(76) * PStPartSpec
+		regular: ef_hasfocus(80) * PStPartSpec
+		regular: hilite(84) * PStPartSpec
+		regular: divider(88) * PStPartSpec
+		regular: check(92) * PStPartSpec
+		regular: popup_menu(96) * PStPartSpec
+		regular: progressbar_track(100) * PStPartSpec
+		regular: progressbar_fill(104) * PStPartSpec
+		regular: radiobutton_on(108) * PStPartSpec
+		regular: radiobutton_off(112) * PStPartSpec
+		regular: up_arrow(116) * PStPartSpec
+		regular: up_arrow_pressed(120) * PStPartSpec
+		regular: dn_arrow(124) * PStPartSpec
+		regular: dn_arrow_pressed(128) * PStPartSpec
+		regular: sb_v_track(132) * PStPartSpec
+		regular: lt_arrow(136) * PStPartSpec
+		regular: lt_arrow_pressed(140) * PStPartSpec
+		regular: rt_arrow(144) * PStPartSpec
+		regular: rt_arrow_pressed(148) * PStPartSpec
+		regular: sb_h_track(152) * PStPartSpec
+		regular: sb_thumb(156) * PStPartSpec
+		regular: sl_thumb(160) * PStPartSpec
+		regular: sl_track(164) * PStPartSpec
+		regular: tab_active(168) * PStPartSpec
+		regular: tab_inactive(172) * PStPartSpec
+		regular: file(176) * PStPartSpec
+		regular: folder(180) * PStPartSpec
+***
+Struct:SStADPCMCOEFSET(4)
+		regular: iCoef1(0) 		TEcTypeKind_2Byte(2)
+		regular: iCoef2(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:SStFormat(50)
+		regular: wFormatTag(0) 		TEcTypeKind_2Byte(2)
+		regular: nChannels(0) 		TEcTypeKind_2Byte(2)
+		regular: nSamplesPerSec(0) 		TEcTypeKind_4Byte(4)
+		regular: nAvgBytesPerSec(0) 		TEcTypeKind_4Byte(4)
+		regular: nBlockAlign(0) 		TEcTypeKind_2Byte(2)
+		regular: wBitsPerSample(0) 		TEcTypeKind_2Byte(2)
+		regular: cbSize(0) 		TEcTypeKind_2Byte(2)
+		regular: wSamplesPerBlock(0) 		TEcTypeKind_2Byte(2)
+		regular: wNumCoef(0) 		TEcTypeKind_2Byte(2)
+		regular: aCoef(0) [] 			Struct:SStADPCMCOEFSET(4)
+***
+Template:SStSoundData(72)
+	Tag: DDNS
+	Desc: Sound Data
+	Persistent Size: 72
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: flags(8) 		TEcTypeKind_4Byte(4)
+		regular: format_header(12) [] 			TEcTypeKind_1Byte(1)
+		regular: duration_ticks(62) 		TEcTypeKind_2Byte(2)
+		regular: num_bytes(64) 		TEcTypeKind_4Byte(4)
+		regular: data(68) 		TEcTypeKind_4Byte(4)
+***
+Template:SStSubtitle(32)
+	Tag: TBUS
+	Desc: Subtitle Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: data(24) 		TEcTypeKind_4Byte(4)
+		varindex: numSubtitles(28) 		TEcTypeKind_4Byte(4)
+		vararray: subtitles(32) 		TEcTypeKind_4Byte(4)
+***
+Template:TMtErrorBindingArray(32)
+	Tag: AEUU
+	Desc: Error Binding Array
+	Persistent Size: 160
+	VarElem Size: 128
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numErrorBindings(28) 		TEcTypeKind_4Byte(4)
+		vararray: errorBindings(32) 		Struct:UUtErrorBinding(128)
+***
+Template:TMtFloatArray(32)
+	Tag: AFMT
+	Desc: Float Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numFloats(30) 		TEcTypeKind_2Byte(2)
+		vararray: numbers(32) 		TEcTypeKind_4Byte(4)
+***
+Template:TMtIndexArray(32)
+	Tag: AXDI
+	Desc: Index Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numIndices(28) 		TEcTypeKind_4Byte(4)
+		vararray: indices(32) 		TEcTypeKind_4Byte(4)
+***
+Template:TMtString(136)
+	Tag: rtST
+	Desc: String
+	Persistent Size: 136
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: string(8) [] 			TEcTypeKind_1Byte(1)
+***
+Template:TMtStringArray(32)
+	Tag: ANtS
+	Desc: String Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numStrings(30) 		TEcTypeKind_2Byte(2)
+		vararray: string(32) * TMtString
+***
+Struct:TMtTemplateRef(4)
+		regular: templateRef(0) * void
+***
+Template:TMtTemplateRefArray(32)
+	Tag: ARMT
+	Desc: Template Reference Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numRefs(28) 		TEcTypeKind_4Byte(4)
+		vararray: templateRefs(32) 		Struct:TMtTemplateRef(4)
+***
+Template:TRtAimingScreen(36)
+	Tag: SART
+	Desc: Totoro Aiming Screen
+	Persistent Size: 36
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: animation(8) * TRtAnimation
+		regular: negativeYawDelta(12) 		TEcTypeKind_4Byte(4)
+		regular: positiveYawDelta(16) 		TEcTypeKind_4Byte(4)
+		regular: negativeYawFrameCount(20) 		TEcTypeKind_2Byte(2)
+		regular: positiveYawFrameCount(22) 		TEcTypeKind_2Byte(2)
+		regular: negativePitchDelta(24) 		TEcTypeKind_4Byte(4)
+		regular: positivePitchDelta(28) 		TEcTypeKind_4Byte(4)
+		regular: negativePitchFrameCount(32) 		TEcTypeKind_2Byte(2)
+		regular: positivePitchFrameCount(34) 		TEcTypeKind_2Byte(2)
+***
+Template:TRtAnimation(392)
+	Tag: MART
+	Desc: Totoro Animation Sequence
+	Persistent Size: 392
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: instanceName(8) 		TEcTypeKind_4Byte(4)
+		regular: heights(12) 		TEcTypeKind_4Byte(4)
+		regular: positions(16) 		TEcTypeKind_4Byte(4)
+		regular: attacks(20) 		TEcTypeKind_4Byte(4)
+		regular: takeDamages(24) 		TEcTypeKind_4Byte(4)
+		regular: blurs(28) 		TEcTypeKind_4Byte(4)
+		regular: shortcuts(32) 		TEcTypeKind_4Byte(4)
+		regular: throwInfo(36) 		TEcTypeKind_4Byte(4)
+		regular: footsteps(40) 		TEcTypeKind_4Byte(4)
+		regular: particles(44) 		TEcTypeKind_4Byte(4)
+		regular: positionPoints(48) 		TEcTypeKind_4Byte(4)
+		regular: data(52) 		TEcTypeKind_4Byte(4)
+		regular: newSounds(56) 		TEcTypeKind_4Byte(4)
+		regular: flags(60) 		TEcTypeKind_4Byte(4)
+		regular: directAnimation(64) [] * TRtAnimation
+		regular: usedParts(72) 		TEcTypeKind_4Byte(4)
+		regular: replaceParts(76) 		TEcTypeKind_4Byte(4)
+		regular: finalRotation(80) 		TEcTypeKind_4Byte(4)
+		regular: moveDirection(84) 		TEcTypeKind_2Byte(2)
+		regular: vocalizationType(86) 		TEcTypeKind_2Byte(2)
+		regular: extentInfo(88) 		Struct:TRtExtentInfo(232)
+		regular: attackName(320) [] 			TEcTypeKind_1Byte(1)
+		regular: hardPause(336) 		TEcTypeKind_2Byte(2)
+		regular: softPause(338) 		TEcTypeKind_2Byte(2)
+		regular: numNewSounds(340) 		TEcTypeKind_4Byte(4)
+		regular: soundName(344) 		TEcTypeKind_4Byte(4)
+		regular: soundFrame(348) 		TEcTypeKind_2Byte(2)
+		regular: fps(350) 		TEcTypeKind_2Byte(2)
+		regular: compressionSize(352) 		TEcTypeKind_2Byte(2)
+		regular: type(354) 		TEcTypeKind_2Byte(2)
+		regular: aimingType(356) 		TEcTypeKind_2Byte(2)
+		regular: fromState(358) 		TEcTypeKind_2Byte(2)
+		regular: toState(360) 		TEcTypeKind_2Byte(2)
+		regular: numParts(362) 		TEcTypeKind_2Byte(2)
+		regular: numFrames(364) 		TEcTypeKind_2Byte(2)
+		regular: duration(366) 		TEcTypeKind_2Byte(2)
+		regular: varient(368) 		TEcTypeKind_2Byte(2)
+		regular: varientEnd(370) 		TEcTypeKind_2Byte(2)
+		regular: atomicStart(372) 		TEcTypeKind_2Byte(2)
+		regular: atomicEnd(374) 		TEcTypeKind_2Byte(2)
+		regular: endInterpolation(376) 		TEcTypeKind_2Byte(2)
+		regular: maxInterpolation(378) 		TEcTypeKind_2Byte(2)
+		regular: actionFrame(380) 		TEcTypeKind_2Byte(2)
+		regular: firstLevel(382) 		TEcTypeKind_2Byte(2)
+		regular: invulnerableStart(384) 		TEcTypeKind_1Byte(1)
+		regular: invulnerableLength(385) 		TEcTypeKind_1Byte(1)
+		regular: numAttacks(386) 		TEcTypeKind_1Byte(1)
+		regular: numTakeDamages(387) 		TEcTypeKind_1Byte(1)
+		regular: numBlurs(388) 		TEcTypeKind_1Byte(1)
+		regular: numShortcuts(389) 		TEcTypeKind_1Byte(1)
+		regular: numFootsteps(390) 		TEcTypeKind_1Byte(1)
+		regular: numParticles(391) 		TEcTypeKind_1Byte(1)
+***
+Template:TRtAnimationCollection(32)
+	Tag: CART
+	Desc: Animation Collection
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: recursiveLookup(24) * TRtAnimationCollection
+		regular: recursiveOnly(28) 		TEcTypeKind_2Byte(2)
+		varindex: numAnimations(30) 		TEcTypeKind_2Byte(2)
+		vararray: entry(32) 		Struct:TRtAnimationCollectionPart(12)
+***
+Struct:TRtAnimationCollectionPart(12)
+		regular: weight(0) 		TEcTypeKind_2Byte(2)
+		regular: virtualFromState(0) 		TEcTypeKind_2Byte(2)
+		regular: lookupValue(0) 		TEcTypeKind_4Byte(4)
+		regular: animation(0) * TRtAnimation
+***
+Struct:TRtAttack(32)
+		regular: damageBits(0) 		TEcTypeKind_4Byte(4)
+		regular: knockback(0) 		TEcTypeKind_4Byte(4)
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: damage(0) 		TEcTypeKind_2Byte(2)
+		regular: firstDamageFrame(0) 		TEcTypeKind_2Byte(2)
+		regular: lastDamageFrame(0) 		TEcTypeKind_2Byte(2)
+		regular: damageAnimation(0) 		TEcTypeKind_2Byte(2)
+		regular: hitStun(0) 		TEcTypeKind_2Byte(2)
+		regular: blockStun(0) 		TEcTypeKind_2Byte(2)
+		regular: stagger(0) 		TEcTypeKind_2Byte(2)
+		regular: precedence(0) 		TEcTypeKind_2Byte(2)
+		regular: attackExtentIndex(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:TRtAttackBound(32)
+		regular: frame_index(0) 		TEcTypeKind_2Byte(2)
+		regular: attack_index(0) 		TEcTypeKind_1Byte(1)
+		regular: extent_index(0) 		TEcTypeKind_1Byte(1)
+		regular: position(0) 		Struct:M3tVector3D(12)
+		regular: attack_dist(0) 		TEcTypeKind_4Byte(4)
+		regular: attack_minheight(0) 		TEcTypeKind_4Byte(4)
+		regular: attack_maxheight(0) 		TEcTypeKind_4Byte(4)
+		regular: attack_angle(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:TRtAttackExtent(12)
+		regular: frame_index(0) 		TEcTypeKind_2Byte(2)
+		regular: attack_angle(0) 		TEcTypeKind_2Byte(2)
+		regular: attack_distance(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) 		TEcTypeKind_2Byte(2)
+		regular: attack_minheight(0) 		TEcTypeKind_2Byte(2)
+		regular: attack_maxheight(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:TRtBlur(12)
+		regular: blurParts(0) 		TEcTypeKind_4Byte(4)
+		regular: firstBlurFrame(0) 		TEcTypeKind_2Byte(2)
+		regular: lastBlurFrame(0) 		TEcTypeKind_2Byte(2)
+		regular: blurQuantity(0) 		TEcTypeKind_1Byte(1)
+		regular: blurAmount(0) 		TEcTypeKind_1Byte(1)
+		regular: blurSkip(0) 		TEcTypeKind_1Byte(1)
+		regular: blurPad(0) 		TEcTypeKind_1Byte(1)
+***
+Template:TRtBody(104)
+	Tag: MCRT
+	Desc: Totoro Quaternion Body
+	Persistent Size: 104
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: polygonCount(8) 		TEcTypeKind_4Byte(4)
+		regular: numParts(12) 		TEcTypeKind_2Byte(2)
+		regular: pad0(14) [] 			TEcTypeKind_1Byte(1)
+		regular: debug_name(16) [] 			TEcTypeKind_1Byte(1)
+		regular: geometries(80) 		TEcTypeKind_4Byte(4)
+		regular: translations(84) 		TEcTypeKind_4Byte(4)
+		regular: indexBlocks(88) 		TEcTypeKind_4Byte(4)
+		regular: geometryStorage(92) * TRtGeometryArray
+		regular: translationStorage(96) * TRtTranslationArray
+		regular: indexBlockStorage(100) * TRtIndexBlockArray
+***
+Template:TRtBodySet(28)
+	Tag: SBRT
+	Desc: Totoro Body Set
+	Persistent Size: 28
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: body(8) [] * TRtBody
+***
+Template:TRtBodyTextures(32)
+	Tag: AMRT
+	Desc: Texture Map Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numMaps(30) 		TEcTypeKind_2Byte(2)
+		vararray: maps(32) * M3tTextureMap
+***
+Struct:TRtExtentInfo(232)
+		regular: attack_ring(0) 		Struct:TRtExtentRing(156)
+		regular: firstAttack(0) 		Struct:TRtAttackBound(32)
+		regular: maxAttack(0) 		Struct:TRtAttackBound(32)
+		regular: computed_attack_direction(0) 		TEcTypeKind_4Byte(4)
+		regular: numAttackExtents(0) 		TEcTypeKind_4Byte(4)
+		regular: attackExtents(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:TRtExtentRing(156)
+		regular: max_distance(0) 		TEcTypeKind_4Byte(4)
+		regular: min_height(0) 		TEcTypeKind_4Byte(4)
+		regular: max_height(0) 		TEcTypeKind_4Byte(4)
+		regular: distance(0) [] 			TEcTypeKind_4Byte(4)
+***
+Template:TRtFacingTable(32)
+	Tag: TFRT
+	Desc: Totoro Facing Table
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: tableSize(30) 		TEcTypeKind_2Byte(2)
+		vararray: facing(32) 		TEcTypeKind_4Byte(4)
+***
+Template:TRtGeometryArray(32)
+	Tag: AGRT
+	Desc: Totoro Quaternion Body Geometry Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numGeometries(30) 		TEcTypeKind_2Byte(2)
+		vararray: geometries(32) * M3tGeometry
+***
+Struct:TRtIndexBlock(4)
+		regular: parent(0) 		TEcTypeKind_1Byte(1)
+		regular: child(0) 		TEcTypeKind_1Byte(1)
+		regular: sibling(0) 		TEcTypeKind_1Byte(1)
+		regular: zero(0) 		TEcTypeKind_1Byte(1)
+***
+Template:TRtIndexBlockArray(32)
+	Tag: AIRT
+	Desc: Totoro Quaternion Body Index Array
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numIndexBlocks(30) 		TEcTypeKind_2Byte(2)
+		vararray: indexBlocks(32) 		Struct:TRtIndexBlock(4)
+***
+Struct:TRtParticle(24)
+		regular: startFrame(0) 		TEcTypeKind_2Byte(2)
+		regular: stopFrame(0) 		TEcTypeKind_2Byte(2)
+		regular: partIndex(0) 		TEcTypeKind_2Byte(2)
+		regular: pad(0) 		TEcTypeKind_2Byte(2)
+		regular: particleName(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:TRtPosition(8)
+		regular: location_x(0) 		TEcTypeKind_2Byte(2)
+		regular: location_y(0) 		TEcTypeKind_2Byte(2)
+		regular: toe_to_head_height(0) 		TEcTypeKind_2Byte(2)
+		regular: floor_to_toe_offset(0) 		TEcTypeKind_2Byte(2)
+***
+Template:TRtScreenCollection(32)
+	Tag: CSRT
+	Desc: Screen (aiming) Collection
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numScreens(30) 		TEcTypeKind_2Byte(2)
+		vararray: screen(32) * TRtAimingScreen
+***
+Struct:TRtTakeDamage(4)
+		regular: damage(0) 		TEcTypeKind_2Byte(2)
+		regular: frame(0) 		TEcTypeKind_2Byte(2)
+***
+Template:TRtTranslationArray(32)
+	Tag: ATRT
+	Desc: Totoro Quaternion Body Translation Array
+	Persistent Size: 44
+	VarElem Size: 12
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: numTranslations(30) 		TEcTypeKind_2Byte(2)
+		vararray: translations(32) 		Struct:M3tPoint3D(12)
+***
+Template:TStFont(1056)
+	Tag: TFST
+	Desc: Font
+	Persistent Size: 1060
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: font_size(14) 		TEcTypeKind_2Byte(2)
+		regular: font_style(16) 		Enum:TStFontStyle(4)
+		regular: ascending_height(20) 		TEcTypeKind_2Byte(2)
+		regular: descending_height(22) 		TEcTypeKind_2Byte(2)
+		regular: leading_height(24) 		TEcTypeKind_2Byte(2)
+		regular: leading_width(26) 		TEcTypeKind_2Byte(2)
+		regular: glyph_arrays(28) [] * TStGlyphArray
+		varindex: num_longs(1052) 		TEcTypeKind_4Byte(4)
+		vararray: longs(1056) 		TEcTypeKind_4Byte(4)
+***
+Template:TStFontFamily(32)
+	Tag: FFST
+	Desc: Font Family
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: font_language(24) * TStFontLanguage
+		varindex: num_fonts(28) 		TEcTypeKind_4Byte(4)
+		vararray: fonts(32) * TStFont
+***
+Struct:TStFontInfo(16)
+		regular: font_family(0) * TStFontFamily
+		regular: font_style(0) 		Enum:TStFontStyle(4)
+		regular: font_shade(0) 		TEcTypeKind_4Byte(4)
+		regular: pad(0) [] 			TEcTypeKind_1Byte(1)
+		regular: font_size(0) 		TEcTypeKind_2Byte(2)
+***
+Template:TStFontLanguage(328)
+	Tag: LFST
+	Desc: Font Language
+	Persistent Size: 328
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: breaking_1(8) [] 			TEcTypeKind_1Byte(1)
+		regular: breaking_2(72) [] 			TEcTypeKind_1Byte(1)
+		regular: breaking_3(136) [] 			TEcTypeKind_1Byte(1)
+		regular: breaking_4(200) [] 			TEcTypeKind_1Byte(1)
+		regular: breaking_5(264) [] 			TEcTypeKind_1Byte(1)
+***
+Enum:TStFontStyle(4)
+***
+Struct:TStGlyph(20)
+		regular: code(0) 		TEcTypeKind_2Byte(2)
+		regular: kerning(0) 		TEcTypeKind_2Byte(2)
+		regular: width(0) 		TEcTypeKind_2Byte(2)
+		regular: height(0) 		TEcTypeKind_2Byte(2)
+		regular: origin_x(0) 		TEcTypeKind_2Byte(2)
+		regular: origin_y(0) 		TEcTypeKind_2Byte(2)
+		regular: longs_offset(0) 		TEcTypeKind_4Byte(4)
+		regular: cell(0) 		TEcTypeKind_4Byte(4)
+***
+Template:TStGlyphArray(5128)
+	Tag: AGST
+	Desc: Glyph Array
+	Persistent Size: 5128
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: glyphs(8) [] 			Struct:TStGlyph(20)
+***
+Struct:UUtErrorBinding(128)
+		regular: errorText(0) [] 			TEcTypeKind_1Byte(1)
+		regular: error(0) 		TEcTypeKind_2Byte(2)
+***
+Struct:UVtData(64)
+		regular: instance_name(0) [] 			TEcTypeKind_1Byte(1)
+		regular: name(0) [] 			TEcTypeKind_1Byte(1)
+***
+Template:UVtDataList(32)
+	Tag: LDVU
+	Desc: UV Data List
+	Persistent Size: 96
+	VarElem Size: 64
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: data_type(24) 		TEcTypeKind_4Byte(4)
+		varindex: num_data_entries(28) 		TEcTypeKind_4Byte(4)
+		vararray: data(32) 		Struct:UVtData(64)
+***
+Struct:WMtCursor(8)
+		regular: cursor_type(0) 		TEcTypeKind_4Byte(4)
+		regular: cursor_partspec(0) * void
+***
+Template:WMtCursorList(32)
+	Tag: LCMW
+	Desc: WM Cursor List
+	Persistent Size: 40
+	VarElem Size: 8
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		varindex: num_cursors(28) 		TEcTypeKind_4Byte(4)
+		vararray: cursors(32) 		Struct:WMtCursor(8)
+***
+Template:WMtDialogData(288)
+	Tag: DDMW
+	Desc: WM Dialog Data
+	Persistent Size: 580
+	VarElem Size: 292
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: title(8) [] 			TEcTypeKind_1Byte(1)
+		regular: id(264) 		TEcTypeKind_2Byte(2)
+		regular: unused(266) 		TEcTypeKind_2Byte(2)
+		regular: flags(268) 		TEcTypeKind_4Byte(4)
+		regular: style(272) 		TEcTypeKind_4Byte(4)
+		regular: x(276) 		TEcTypeKind_2Byte(2)
+		regular: y(278) 		TEcTypeKind_2Byte(2)
+		regular: width(280) 		TEcTypeKind_2Byte(2)
+		regular: height(282) 		TEcTypeKind_2Byte(2)
+		varindex: num_items(284) 		TEcTypeKind_4Byte(4)
+		vararray: items(288) 		Struct:WMtDialogItemData(292)
+***
+Struct:WMtDialogItemData(292)
+		regular: title(0) [] 			TEcTypeKind_1Byte(1)
+		regular: windowtype(0) 		TEcTypeKind_2Byte(2)
+		regular: id(0) 		TEcTypeKind_2Byte(2)
+		regular: flags(0) 		TEcTypeKind_4Byte(4)
+		regular: style(0) 		TEcTypeKind_4Byte(4)
+		regular: x(0) 		TEcTypeKind_2Byte(2)
+		regular: y(0) 		TEcTypeKind_2Byte(2)
+		regular: width(0) 		TEcTypeKind_2Byte(2)
+		regular: height(0) 		TEcTypeKind_2Byte(2)
+		regular: font_info(0) 		Struct:TStFontInfo(16)
+***
+Template:WMtMenuBarData(32)
+	Tag: BMMW
+	Desc: WM Menu Bar
+	Persistent Size: 36
+	VarElem Size: 4
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad(8) [] 			TEcTypeKind_1Byte(1)
+		regular: id(26) 		TEcTypeKind_2Byte(2)
+		varindex: num_menus(28) 		TEcTypeKind_4Byte(4)
+		vararray: menus(32) * WMtMenuData
+***
+Template:WMtMenuData(96)
+	Tag: _MMW
+	Desc: WM Menu
+	Persistent Size: 164
+	VarElem Size: 68
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: pad0(8) [] 			TEcTypeKind_1Byte(1)
+		regular: id(26) 		TEcTypeKind_2Byte(2)
+		regular: title(28) [] 			TEcTypeKind_1Byte(1)
+		varindex: num_items(92) 		TEcTypeKind_4Byte(4)
+		vararray: items(96) 		Struct:WMtMenuItemData(68)
+***
+Struct:WMtMenuItemData(68)
+		regular: flags(0) 		TEcTypeKind_2Byte(2)
+		regular: id(0) 		TEcTypeKind_2Byte(2)
+		regular: title(0) [] 			TEcTypeKind_1Byte(1)
+***
+Struct:WPtMarker(24)
+		regular: position(0) 		Struct:M3tPoint3D(12)
+		regular: vector(0) 		Struct:M3tVector3D(12)
+***
+Struct:WPtParticleAttachment(80)
+		regular: matrix(0) 		Struct:M3tMatrix4x3(48)
+		regular: classname(0) [] 			TEcTypeKind_1Byte(1)
+		regular: classptr(0) 		TEcTypeKind_4Byte(4)
+		regular: ammo_used(0) 		TEcTypeKind_2Byte(2)
+		regular: chamber_time(0) 		TEcTypeKind_2Byte(2)
+		regular: cheat_chamber_time(0) 		TEcTypeKind_2Byte(2)
+		regular: minfire_time(0) 		TEcTypeKind_2Byte(2)
+		regular: shooter_index(0) 		TEcTypeKind_2Byte(2)
+		regular: start_delay(0) 		TEcTypeKind_2Byte(2)
+***
+Enum:WPtPowerupType(4)
+***
+Struct:WPtRecoil(20)
+		regular: base(0) 		TEcTypeKind_4Byte(4)
+		regular: max(0) 		TEcTypeKind_4Byte(4)
+		regular: factor(0) 		TEcTypeKind_4Byte(4)
+		regular: returnSpeed(0) 		TEcTypeKind_4Byte(4)
+		regular: firingReturnSpeed(0) 		TEcTypeKind_4Byte(4)
+***
+Struct:WPtSprite(12)
+		regular: texture(0) * M3tTextureMap
+		regular: shade(0) 		TEcTypeKind_4Byte(4)
+		regular: scale(0) 		TEcTypeKind_4Byte(4)
+***
+Template:WPtWeaponClass(1820)
+	Tag: CWNO
+	Desc: Oni Weapon Class
+	Persistent Size: 1820
+	VarElem Size: 0
+	Fields: 
+		regular: (null)(0) 		TEcTypeKind_4Byte(4)
+		regular: (null)(4) 		TEcTypeKind_4Byte(4)
+		regular: sight(8) 		Struct:WPtMarker(24)
+		regular: maximum_sight_distance(32) 		TEcTypeKind_4Byte(4)
+		regular: laser_color(36) 		TEcTypeKind_4Byte(4)
+		regular: cursor(40) 		Struct:WPtSprite(12)
+		regular: cursor_targeted(52) 		Struct:WPtSprite(12)
+		regular: tunnel(64) 		Struct:WPtSprite(12)
+		regular: tunnel_count(76) 		TEcTypeKind_4Byte(4)
+		regular: tunnel_spacing(80) 		TEcTypeKind_4Byte(4)
+		regular: icon(84) * M3tTextureMap
+		regular: hud_empty(88) * M3tTextureMap
+		regular: hud_fill(92) * M3tTextureMap
+		regular: geometry(96) * M3tGeometry
+		regular: name(100) [] 			TEcTypeKind_1Byte(1)
+		regular: aimingSpeed(132) 		TEcTypeKind_4Byte(4)
+		regular: private_recoil_info(136) 		Struct:WPtRecoil(20)
+		regular: secondHandVector(156) 		Struct:M3tVector3D(12)
+		regular: secondHandUpVector(168) 		Struct:M3tVector3D(12)
+		regular: secondHandPosition(180) 		Struct:M3tPoint3D(12)
+		regular: freeTime(192) 		TEcTypeKind_2Byte(2)
+		regular: recoilAnimType(194) 		TEcTypeKind_2Byte(2)
+		regular: reloadAnimType(196) 		TEcTypeKind_2Byte(2)
+		regular: reloadTime(198) 		TEcTypeKind_2Byte(2)
+		regular: max_ammo(200) 		TEcTypeKind_2Byte(2)
+		regular: attachment_count(202) 		TEcTypeKind_2Byte(2)
+		regular: shooter_count(204) 		TEcTypeKind_2Byte(2)
+		regular: reload_delay_time(206) 		TEcTypeKind_2Byte(2)
+		regular: stopChamberThreshold(208) 		TEcTypeKind_2Byte(2)
+		regular: pad(210) 		TEcTypeKind_2Byte(2)
+		regular: flags(212) 		TEcTypeKind_4Byte(4)
+		regular: ai_parameters(216) 		Struct:AI2tWeaponParameters(128)
+		regular: ai_parameters_alt(344) 		Struct:AI2tWeaponParameters(128)
+		regular: attachment(472) [] 			Struct:WPtParticleAttachment(80)
+		regular: empty_soundname(1752) [] 			TEcTypeKind_1Byte(1)
+		regular: empty_sound(1784) 		TEcTypeKind_4Byte(4)
+		regular: glow_texture(1788) * M3tTextureMap
+		regular: loaded_glow_texture(1792) * M3tTextureMap
+		regular: glow_scale(1796) [] 			TEcTypeKind_4Byte(4)
+		regular: pickup_offset(1804) 		Struct:M3tPoint3D(12)
+		regular: display_yoffset(1816) 		TEcTypeKind_4Byte(4)
+***
